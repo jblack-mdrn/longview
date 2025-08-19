@@ -64,9 +64,7 @@ export default function Contact() {
                 <Mail className="w-6 h-6 text-carolina-blue mr-4" />
                 <div>
                   <div className="font-semibold">Email</div>
-                  <a href="mailto:josh@longviewstreetpartners.com" className="text-carolina-blue hover:text-blue-300 transition-colors">
-                    josh@longviewstreetpartners.com
-                  </a>
+                  <a href="mailto:josh@longviewstreetpartners.com" className="text-carolina-blue hover:text-blue-300 transition-colors">josh@longviewstreetpartners.co</a>
                 </div>
               </div>
               
