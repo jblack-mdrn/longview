@@ -33,5 +33,16 @@ An informational website for Longview Street Partners search fund showcasing Jos
 - Incorporate logo prominently in navigation
 - Follow inspiration from nuarcpartners.com and ionianpinepartners.com
 
+## Deployment Setup
+- Static deployment configured with `deploymentTarget = "static"`
+- Build script creates `dist/` directory with static files
+- Use `./build-static.sh` to prepare files for deployment
+
+## Build Commands
+- Development: `npm run dev`
+- Production build: `npm run build` 
+- Static deployment build: `./build-static.sh` (reorganizes files for Replit static deployment)
+
 ## Recent Changes
 - Initial project setup - Aug 19, 2025
+- Fixed deployment configuration for static hosting - Aug 19, 2025
