@@ -1,138 +1,94 @@
-import { Search, BarChart3, Zap } from "lucide-react";
+import { Target, TrendingUp, Users, Award } from "lucide-react";
 
 export default function InvestmentApproach() {
+  const investmentCriteria = [
+    {
+      icon: <Target className="w-8 h-8 text-carolina-blue" />,
+      title: "Target Profile",
+      description: "B2B SaaS businesses with $2-10M revenue, proven product-market fit, and strong recurring revenue models"
+    },
+    {
+      icon: <TrendingUp className="w-8 h-8 text-carolina-blue" />,
+      title: "Growth Focus",
+      description: "Companies with sustainable growth potential, strong unit economics, and opportunities for operational improvements"
+    },
+    {
+      icon: <Users className="w-8 h-8 text-carolina-blue" />,
+      title: "Partnership Approach",
+      description: "Collaborative partnership with existing management teams, focusing on strategic growth initiatives and operational excellence"
+    },
+    {
+      icon: <Award className="w-8 h-8 text-carolina-blue" />,
+      title: "Value Creation",
+      description: "Leveraging operational expertise, strategic partnerships, and growth capital to accelerate business performance"
+    }
+  ];
+
   return (
     <section id="approach" className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-navy-blue mb-4">Investment Approach</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Focused on acquiring and accelerating exceptional B2B SaaS businesses 
-            through disciplined analysis and hands-on value creation.
+            Our disciplined approach focuses on identifying and partnering with exceptional B2B SaaS businesses 
+            to drive sustainable growth and value creation.
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
-          <div>
-            <h3 className="text-3xl font-bold text-navy-blue mb-6">Our Focus</h3>
-            <div className="space-y-6">
-              <div className="flex items-start">
-                <div className="w-2 h-2 bg-carolina-blue rounded-full mt-3 mr-4"></div>
-                <div>
-                  <h4 className="font-bold text-lg text-navy-blue mb-2">B2B SaaS Businesses</h4>
-                  <p className="text-gray-600">
-                    Recurring revenue models with proven product-market fit and growth potential.
-                    Focus on businesses serving business customers with sticky, mission-critical software.
-                  </p>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+          {investmentCriteria.map((criterion, index) => (
+            <div key={index} className="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+              <div className="flex items-start space-x-4">
+                <div className="flex-shrink-0">
+                  {criterion.icon}
                 </div>
-              </div>
-              <div className="flex items-start">
-                <div className="w-2 h-2 bg-carolina-blue rounded-full mt-3 mr-4"></div>
                 <div>
-                  <h4 className="font-bold text-lg text-navy-blue mb-2">$3M - $25M ARR</h4>
-                  <p className="text-gray-600">
-                    Established businesses ready for the next phase of growth and optimization.
-                    Companies with demonstrated traction but significant opportunity ahead.
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-start">
-                <div className="w-2 h-2 bg-carolina-blue rounded-full mt-3 mr-4"></div>
-                <div>
-                  <h4 className="font-bold text-lg text-navy-blue mb-2">Strong Unit Economics</h4>
-                  <p className="text-gray-600">
-                    Sustainable business models with clear paths to profitability and scale.
-                    Healthy LTV/CAC ratios and efficient go-to-market strategies.
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-start">
-                <div className="w-2 h-2 bg-carolina-blue rounded-full mt-3 mr-4"></div>
-                <div>
-                  <h4 className="font-bold text-lg text-navy-blue mb-2">Underperforming Potential</h4>
-                  <p className="text-gray-600">
-                    Companies that may be falling short of VC/Growth Equity expectations, 
-                    creating compelling search fund acquisition opportunities.
+                  <h3 className="text-xl font-semibold text-navy-blue mb-3">
+                    {criterion.title}
+                  </h3>
+                  <p className="text-gray-600 leading-relaxed">
+                    {criterion.description}
                   </p>
                 </div>
               </div>
             </div>
-          </div>
-          <div className="bg-white rounded-xl p-8 shadow-lg">
-            <h3 className="text-2xl font-bold text-navy-blue mb-6">Key Metrics We Target</h3>
-            <div className="space-y-4">
-              <div className="flex justify-between items-center py-2 border-b border-gray-100">
-                <span className="text-gray-600">Annual Recurring Revenue</span>
-                <span className="font-semibold text-navy-blue">$3M - $25M</span>
-              </div>
-              <div className="flex justify-between items-center py-2 border-b border-gray-100">
-                <span className="text-gray-600">Growth Rate</span>
-                <span className="font-semibold text-navy-blue">20%+ YoY</span>
-              </div>
-              <div className="flex justify-between items-center py-2 border-b border-gray-100">
-                <span className="text-gray-600">Gross Retention</span>
-                <span className="font-semibold text-navy-blue">90%+</span>
-              </div>
-              <div className="flex justify-between items-center py-2">
-                <span className="text-gray-600">LTV/CAC Ratio</span>
-                <span className="font-semibold text-navy-blue">3x+</span>
-              </div>
-            </div>
-          </div>
+          ))}
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
-          <div className="text-center bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow duration-300">
-            <div className="w-16 h-16 bg-carolina-blue rounded-full flex items-center justify-center mx-auto mb-6">
-              <Search className="w-8 h-8 text-white" />
-            </div>
-            <h3 className="text-xl font-bold text-navy-blue mb-4">Disciplined Sourcing</h3>
-            <p className="text-gray-600">
-              Systematic approach to identifying exceptional businesses with strong fundamentals 
-              and growth potential. Leveraging network across PE, VC, and operating communities.
-            </p>
-          </div>
-
-          <div className="text-center bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow duration-300">
-            <div className="w-16 h-16 bg-carolina-blue rounded-full flex items-center justify-center mx-auto mb-6">
-              <BarChart3 className="w-8 h-8 text-white" />
-            </div>
-            <h3 className="text-xl font-bold text-navy-blue mb-4">Rigorous Diligence</h3>
-            <p className="text-gray-600">
-              Comprehensive analysis leveraging both investment and operating expertise 
-              to assess opportunities. Deep dive into unit economics, market dynamics, and growth drivers.
-            </p>
-          </div>
-
-          <div className="text-center bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow duration-300">
-            <div className="w-16 h-16 bg-carolina-blue rounded-full flex items-center justify-center mx-auto mb-6">
-              <Zap className="w-8 h-8 text-white" />
-            </div>
-            <h3 className="text-xl font-bold text-navy-blue mb-4">Value Creation</h3>
-            <p className="text-gray-600">
-              Hands-on approach to accelerating growth through operational improvements, 
-              GTM optimization, and strategic initiatives. Focus on sustainable, long-term value.
-            </p>
-          </div>
-        </div>
-
-        <div className="mt-16 bg-white rounded-2xl p-8 lg:p-12">
-          <h3 className="text-3xl font-bold text-navy-blue mb-8 text-center">Investment Thesis Highlights</h3>
-          <div className="grid md:grid-cols-2 gap-8">
+        <div className="bg-white p-8 rounded-lg shadow-lg">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
-              <h4 className="text-xl font-bold text-navy-blue mb-4">VC/Growth Equity GTM Optimization</h4>
-              <p className="text-gray-600 leading-relaxed">
-                Many B2B SaaS companies underperform VC expectations due to inefficient go-to-market strategies. 
-                Joshua's operating experience in revenue strategy and ops positions him to identify and fix these issues, 
-                creating compelling acquisition opportunities at attractive valuations.
-              </p>
+              <h3 className="text-2xl font-bold text-navy-blue mb-4">Strategic Focus Areas</h3>
+              <ul className="space-y-3 text-gray-600">
+                <li className="flex items-center space-x-3">
+                  <div className="w-2 h-2 bg-carolina-blue rounded-full"></div>
+                  <span>Customer acquisition and retention optimization</span>
+                </li>
+                <li className="flex items-center space-x-3">
+                  <div className="w-2 h-2 bg-carolina-blue rounded-full"></div>
+                  <span>Product development and market expansion</span>
+                </li>
+                <li className="flex items-center space-x-3">
+                  <div className="w-2 h-2 bg-carolina-blue rounded-full"></div>
+                  <span>Operational efficiency and process optimization</span>
+                </li>
+                <li className="flex items-center space-x-3">
+                  <div className="w-2 h-2 bg-carolina-blue rounded-full"></div>
+                  <span>Strategic partnerships and business development</span>
+                </li>
+                <li className="flex items-center space-x-3">
+                  <div className="w-2 h-2 bg-carolina-blue rounded-full"></div>
+                  <span>Technology infrastructure and scalability</span>
+                </li>
+              </ul>
             </div>
-            <div>
-              <h4 className="text-xl font-bold text-navy-blue mb-4">Operational Value Creation</h4>
-              <p className="text-gray-600 leading-relaxed">
-                With hands-on experience scaling B2B SaaS companies from the ground up, Joshua brings practical 
-                knowledge of financial planning, revenue operations, and organizational design that drives 
-                sustainable growth and enterprise value creation.
+            <div className="bg-gradient-to-br from-carolina-blue to-navy-blue text-white p-6 rounded-lg">
+              <h4 className="text-xl font-semibold mb-4">Investment Thesis</h4>
+              <p className="text-blue-100 leading-relaxed">
+                We believe the B2B SaaS market presents exceptional opportunities for value creation through 
+                operational improvements, strategic growth initiatives, and disciplined capital allocation. 
+                Our hands-on approach and deep sector expertise enable us to partner effectively with 
+                management teams to accelerate growth and build enduring businesses.
               </p>
             </div>
           </div>

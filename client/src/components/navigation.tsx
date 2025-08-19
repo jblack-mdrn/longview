@@ -1,81 +1,116 @@
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
-import logoPath from "@assets/LSP Logo 1 (Aug-25)_1755621254564.png";
+import lspLogo from "@assets/LSP Logo 1 (Aug-25)_1755621254564.png";
 
 export default function Navigation() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  const navLinks = [
-    { href: "#about", label: "About Josh" },
-    { href: "#approach", label: "Investment Approach" },
-    { href: "#search-fund", label: "Search Fund Overview" },
-    { href: "#contact", label: "Contact" },
-  ];
-
-  const handleNavClick = (href: string) => {
-    const target = document.querySelector(href);
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
     }
-    setMobileMenuOpen(false);
+    setIsMenuOpen(false);
   };
 
   return (
-    <>
-      <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-100 z-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-20">
-            <div className="flex items-center">
-              <img 
-                src={logoPath} 
-                alt="Longview Street Partners Logo" 
-                className="h-16 w-auto" 
-              />
-            </div>
-            <div className="hidden md:block">
-              <div className="ml-10 flex items-baseline space-x-8">
-                {navLinks.map((link) => (
-                  <button
-                    key={link.href}
-                    onClick={() => handleNavClick(link.href)}
-                    className="text-navy-blue hover:text-carolina-blue transition-colors duration-200 font-medium text-lg"
-                  >
-                    {link.label}
-                  </button>
-                ))}
-              </div>
-            </div>
-            <div className="md:hidden">
-              <Button
-                variant="ghost"
-                size="sm"
-                onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="text-navy-blue hover:text-carolina-blue"
+    <nav className="bg-white shadow-lg fixed w-full top-0 z-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex justify-between items-center h-16">
+          {/* Logo */}
+          <div className="flex-shrink-0 flex items-center">
+            <img
+              src={lspLogo}
+              alt="Longview Street Partners"
+              className="h-10 w-auto"
+            />
+          </div>
+
+          {/* Desktop Menu */}
+          <div className="hidden md:block">
+            <div className="ml-10 flex items-baseline space-x-8">
+              <button
+                onClick={() => scrollToSection('home')}
+                className="text-navy-blue hover:text-carolina-blue px-3 py-2 text-sm font-medium transition-colors"
               >
-                {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-              </Button>
+                Home
+              </button>
+              <button
+                onClick={() => scrollToSection('about')}
+                className="text-navy-blue hover:text-carolina-blue px-3 py-2 text-sm font-medium transition-colors"
+              >
+                About
+              </button>
+              <button
+                onClick={() => scrollToSection('approach')}
+                className="text-navy-blue hover:text-carolina-blue px-3 py-2 text-sm font-medium transition-colors"
+              >
+                Investment Approach
+              </button>
+              <button
+                onClick={() => scrollToSection('search-fund')}
+                className="text-navy-blue hover:text-carolina-blue px-3 py-2 text-sm font-medium transition-colors"
+              >
+                Search Fund
+              </button>
+              <button
+                onClick={() => scrollToSection('contact')}
+                className="text-navy-blue hover:text-carolina-blue px-3 py-2 text-sm font-medium transition-colors"
+              >
+                Contact
+              </button>
             </div>
           </div>
-        </div>
-        
-        {/* Mobile menu */}
-        {mobileMenuOpen && (
+
+          {/* Mobile menu button */}
           <div className="md:hidden">
-            <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t border-gray-100">
-              {navLinks.map((link) => (
-                <button
-                  key={link.href}
-                  onClick={() => handleNavClick(link.href)}
-                  className="block w-full text-left px-3 py-2 text-navy-blue hover:text-carolina-blue font-medium"
-                >
-                  {link.label}
-                </button>
-              ))}
+            <button
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              className="text-navy-blue hover:text-carolina-blue p-2"
+            >
+              {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            </button>
+          </div>
+        </div>
+
+        {/* Mobile Menu */}
+        {isMenuOpen && (
+          <div className="md:hidden">
+            <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+              <button
+                onClick={() => scrollToSection('home')}
+                className="text-navy-blue hover:text-carolina-blue block px-3 py-2 text-base font-medium w-full text-left"
+              >
+                Home
+              </button>
+              <button
+                onClick={() => scrollToSection('about')}
+                className="text-navy-blue hover:text-carolina-blue block px-3 py-2 text-base font-medium w-full text-left"
+              >
+                About
+              </button>
+              <button
+                onClick={() => scrollToSection('approach')}
+                className="text-navy-blue hover:text-carolina-blue block px-3 py-2 text-base font-medium w-full text-left"
+              >
+                Investment Approach
+              </button>
+              <button
+                onClick={() => scrollToSection('search-fund')}
+                className="text-navy-blue hover:text-carolina-blue block px-3 py-2 text-base font-medium w-full text-left"
+              >
+                Search Fund
+              </button>
+              <button
+                onClick={() => scrollToSection('contact')}
+                className="text-navy-blue hover:text-carolina-blue block px-3 py-2 text-base font-medium w-full text-left"
+              >
+                Contact
+              </button>
             </div>
           </div>
         )}
-      </nav>
-    </>
+      </div>
+    </nav>
   );
 }
