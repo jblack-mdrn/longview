@@ -12,12 +12,34 @@ export default function SearchFundOverview() {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
-          <div>
-            <img 
-              src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=600" 
-              alt="Professional business meeting representing partnership and collaboration" 
-              className="rounded-xl shadow-lg w-full h-auto" 
-            />
+          <div className="bg-gradient-to-br from-carolina-blue to-navy-blue rounded-xl p-8 text-white">
+            <h3 className="text-2xl font-bold mb-6">Search Fund Model Benefits</h3>
+            <div className="space-y-4">
+              <div className="flex items-center">
+                <div className="w-5 h-5 bg-white rounded-full mr-3 flex items-center justify-center">
+                  <div className="w-2 h-2 bg-carolina-blue rounded-full"></div>
+                </div>
+                <span>Dedicated full-time operator</span>
+              </div>
+              <div className="flex items-center">
+                <div className="w-5 h-5 bg-white rounded-full mr-3 flex items-center justify-center">
+                  <div className="w-2 h-2 bg-carolina-blue rounded-full"></div>
+                </div>
+                <span>Long-term ownership approach (5-10+ years)</span>
+              </div>
+              <div className="flex items-center">
+                <div className="w-5 h-5 bg-white rounded-full mr-3 flex items-center justify-center">
+                  <div className="w-2 h-2 bg-carolina-blue rounded-full"></div>
+                </div>
+                <span>Aligned investor interests</span>
+              </div>
+              <div className="flex items-center">
+                <div className="w-5 h-5 bg-white rounded-full mr-3 flex items-center justify-center">
+                  <div className="w-2 h-2 bg-carolina-blue rounded-full"></div>
+                </div>
+                <span>Proven track record of value creation</span>
+              </div>
+            </div>
           </div>
           <div>
             <h3 className="text-3xl font-bold text-navy-blue mb-6">What is a Search Fund?</h3>
@@ -27,32 +49,11 @@ export default function SearchFundOverview() {
               This model provides a unique opportunity to partner with a dedicated operator 
               focused on long-term value creation.
             </p>
-            <div className="space-y-4">
-              <div className="flex items-center">
-                <div className="w-5 h-5 bg-carolina-blue rounded-full mr-3 flex items-center justify-center">
-                  <div className="w-2 h-2 bg-white rounded-full"></div>
-                </div>
-                <span className="text-gray-700">Dedicated full-time operator</span>
-              </div>
-              <div className="flex items-center">
-                <div className="w-5 h-5 bg-carolina-blue rounded-full mr-3 flex items-center justify-center">
-                  <div className="w-2 h-2 bg-white rounded-full"></div>
-                </div>
-                <span className="text-gray-700">Long-term ownership approach (5-10+ years)</span>
-              </div>
-              <div className="flex items-center">
-                <div className="w-5 h-5 bg-carolina-blue rounded-full mr-3 flex items-center justify-center">
-                  <div className="w-2 h-2 bg-white rounded-full"></div>
-                </div>
-                <span className="text-gray-700">Aligned investor interests</span>
-              </div>
-              <div className="flex items-center">
-                <div className="w-5 h-5 bg-carolina-blue rounded-full mr-3 flex items-center justify-center">
-                  <div className="w-2 h-2 bg-white rounded-full"></div>
-                </div>
-                <span className="text-gray-700">Proven track record of value creation</span>
-              </div>
-            </div>
+            <p className="text-gray-600 leading-relaxed">
+              Unlike traditional private equity, search funds involve a committed entrepreneur 
+              who becomes the full-time CEO of the acquired company. This alignment creates 
+              exceptional incentives for sustainable growth and long-term value creation.
+            </p>
           </div>
         </div>
 

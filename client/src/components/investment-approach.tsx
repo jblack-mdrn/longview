@@ -58,12 +58,26 @@ export default function InvestmentApproach() {
               </div>
             </div>
           </div>
-          <div>
-            <img 
-              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&h=600" 
-              alt="Business growth analytics and charts representing data-driven approach" 
-              className="rounded-xl shadow-lg w-full h-auto" 
-            />
+          <div className="bg-white rounded-xl p-8 shadow-lg">
+            <h3 className="text-2xl font-bold text-navy-blue mb-6">Key Metrics We Target</h3>
+            <div className="space-y-4">
+              <div className="flex justify-between items-center py-2 border-b border-gray-100">
+                <span className="text-gray-600">Annual Recurring Revenue</span>
+                <span className="font-semibold text-navy-blue">$3M - $25M</span>
+              </div>
+              <div className="flex justify-between items-center py-2 border-b border-gray-100">
+                <span className="text-gray-600">Growth Rate</span>
+                <span className="font-semibold text-navy-blue">20%+ YoY</span>
+              </div>
+              <div className="flex justify-between items-center py-2 border-b border-gray-100">
+                <span className="text-gray-600">Gross Retention</span>
+                <span className="font-semibold text-navy-blue">90%+</span>
+              </div>
+              <div className="flex justify-between items-center py-2">
+                <span className="text-gray-600">LTV/CAC Ratio</span>
+                <span className="font-semibold text-navy-blue">3x+</span>
+              </div>
+            </div>
           </div>
         </div>
 

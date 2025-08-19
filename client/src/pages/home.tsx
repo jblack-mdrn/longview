@@ -8,7 +8,7 @@ import Footer from "@/components/footer";
 
 export default function Home() {
   return (
-    <div className="font-inter text-gray-900 bg-white">
+    <div className="font-inter text-gray-900 bg-white min-h-screen">
       <Navigation />
       <Hero />
       <AboutJosh />

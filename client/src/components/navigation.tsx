@@ -25,12 +25,12 @@ export default function Navigation() {
     <>
       <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-100 z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-16">
+          <div className="flex justify-between items-center h-20">
             <div className="flex items-center">
               <img 
                 src={logoPath} 
                 alt="Longview Street Partners Logo" 
-                className="h-10 w-auto" 
+                className="h-16 w-auto" 
               />
             </div>
             <div className="hidden md:block">
@@ -39,7 +39,7 @@ export default function Navigation() {
                   <button
                     key={link.href}
                     onClick={() => handleNavClick(link.href)}
-                    className="text-navy-blue hover:text-carolina-blue transition-colors duration-200 font-medium"
+                    className="text-navy-blue hover:text-carolina-blue transition-colors duration-200 font-medium text-lg"
                   >
                     {link.label}
                   </button>
