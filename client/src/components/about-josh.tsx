@@ -1,4 +1,5 @@
 import { User, TrendingUp, Beaker } from "lucide-react";
+import joshImage from "@assets/Josh Image_1755622763720.jpg";
 
 export default function AboutJosh() {
   const professionalExperience = [
@@ -50,7 +51,14 @@ export default function AboutJosh() {
     <section id="about" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-navy-blue mb-4">About Joshua Carmenate</h2>
+          <div className="flex flex-col items-center mb-8">
+            <img 
+              src={joshImage} 
+              alt="Joshua Carmenate" 
+              className="w-48 h-48 rounded-full object-cover object-center shadow-xl mb-6 border-4 border-carolina-blue"
+            />
+            <h2 className="text-4xl font-bold text-navy-blue mb-4">About Joshua Carmenate</h2>
+          </div>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             A unique combination of investment expertise and operating experience, 
             focused on accelerating B2B SaaS businesses.
