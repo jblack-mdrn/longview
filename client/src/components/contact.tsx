@@ -78,15 +78,7 @@ export default function Contact() {
                 </div>
               </div>
 
-              <div className="flex items-center">
-                <Linkedin className="w-6 h-6 text-carolina-blue mr-4" />
-                <div>
-                  <div className="font-semibold">LinkedIn</div>
-                  <a href="#" className="text-carolina-blue hover:text-blue-300 transition-colors">
-                    Joshua Carmenate
-                  </a>
-                </div>
-              </div>
+              
             </div>
 
             <div className="mt-12 p-6 bg-white/10 rounded-lg">
