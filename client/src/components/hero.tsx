@@ -1,47 +1,44 @@
-import { ArrowDown } from "lucide-react";
-import lspLogo from "@assets/LSP Logo 1 (Aug-25)_1755621254564.png";
+import { Button } from "@/components/ui/button";
 
 export default function Hero() {
-  const scrollToAbout = () => {
-    const element = document.getElementById('about');
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+  const handleNavClick = (href: string) => {
+    const target = document.querySelector(href);
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   };
 
   return (
-    <section id="home" className="min-h-screen bg-gradient-to-br from-carolina-blue to-navy-blue flex items-center justify-center text-white relative">
-      <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 py-20">
-        <div className="mb-8">
-          <img
-            src={lspLogo}
-            alt="Longview Street Partners"
-            className="h-24 w-auto mx-auto mb-8 filter brightness-0 invert"
-          />
+    <section className="pt-24 pb-20 bg-gradient-to-br from-white to-gray-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center max-w-4xl mx-auto">
+          <h1 className="text-5xl lg:text-7xl font-bold text-navy-blue leading-tight mb-6">
+            Longview Street Partners
+          </h1>
+          <p className="text-2xl text-carolina-blue font-medium mb-8 italic">
+            A clear path from acquisition to acceleration
+          </p>
+          <p className="text-xl text-gray-700 mb-12 leading-relaxed max-w-3xl mx-auto">
+            Partnering with exceptional B2B SaaS businesses through a disciplined search fund approach. 
+            Led by <span className="font-semibold text-navy-blue">Joshua Carmenate</span>, combining 
+            deep investment expertise with hands-on operating experience.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-6 justify-center">
+            <Button
+              onClick={() => handleNavClick("#about")}
+              className="bg-carolina-blue hover:bg-blue-600 text-white px-10 py-4 text-lg font-medium"
+            >
+              Learn About Josh
+            </Button>
+            <Button
+              variant="outline"
+              onClick={() => handleNavClick("#contact")}
+              className="border-2 border-navy-blue text-navy-blue hover:bg-navy-blue hover:text-white px-10 py-4 text-lg font-medium"
+            >
+              Get in Touch
+            </Button>
+          </div>
         </div>
-        
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-          Longview Street Partners
-        </h1>
-        
-        <p className="text-xl md:text-2xl mb-8 text-blue-100 max-w-3xl mx-auto">
-          A search fund focused on acquiring and accelerating B2B SaaS businesses with proven product-market fit
-        </p>
-        
-        <div className="space-y-4 md:space-y-0 md:space-x-6 md:flex md:justify-center">
-          <button
-            onClick={scrollToAbout}
-            className="bg-white text-navy-blue px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors inline-flex items-center space-x-2"
-          >
-            <span>Learn About Our Approach</span>
-            <ArrowDown size={20} />
-          </button>
-        </div>
-      </div>
-      
-      {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <ArrowDown size={24} className="text-white opacity-70" />
       </div>
     </section>
   );

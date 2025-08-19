@@ -1,154 +1,177 @@
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Mail, MapPin, Linkedin } from "lucide-react";
+import { useToast } from "@/hooks/use-toast";
 
 export default function Contact() {
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    subject: "",
+    message: ""
+  });
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const { toast } = useToast();
+
+  const handleInputChange = (field: string, value: string) => {
+    setFormData(prev => ({ ...prev, [field]: value }));
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setIsSubmitting(true);
+
+    try {
+      // Simulate form submission
+      await new Promise(resolve => setTimeout(resolve, 1000));
+      
+      toast({
+        title: "Message sent successfully!",
+        description: "Thank you for your interest. We'll get back to you soon.",
+      });
+
+      setFormData({ name: "", email: "", subject: "", message: "" });
+    } catch (error) {
+      toast({
+        title: "Error sending message",
+        description: "Please try again or contact us directly via email.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
   return (
-    <section id="contact" className="py-20 bg-gray-50">
+    <section id="contact" className="py-20 bg-navy-blue text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-navy-blue mb-4">Contact Us</h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Ready to explore partnership opportunities? We'd love to hear from you.
+          <h2 className="text-4xl font-bold mb-4">Let's Connect</h2>
+          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+            Interested in learning more about Longview Street Partners? 
+            We'd love to hear from you.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-          {/* Contact Information */}
+        <div className="grid lg:grid-cols-2 gap-12 items-start">
           <div>
-            <h3 className="text-2xl font-bold text-navy-blue mb-8">Get in Touch</h3>
-            
+            <h3 className="text-2xl font-bold mb-8">Get In Touch</h3>
             <div className="space-y-6">
-              <div className="flex items-start space-x-4">
-                <div className="bg-carolina-blue rounded-full p-3">
-                  <Mail className="w-6 h-6 text-white" />
-                </div>
+              <div className="flex items-center">
+                <Mail className="w-6 h-6 text-carolina-blue mr-4" />
                 <div>
-                  <h4 className="font-semibold text-navy-blue mb-1">Email</h4>
-                  <a 
-                    href="mailto:josh@longviewstreetpartners.com" 
-                    className="text-gray-600 hover:text-carolina-blue transition-colors"
-                  >
+                  <div className="font-semibold">Email</div>
+                  <a href="mailto:josh@longviewstreetpartners.com" className="text-carolina-blue hover:text-blue-300 transition-colors">
                     josh@longviewstreetpartners.com
                   </a>
                 </div>
               </div>
-
-              <div className="flex items-start space-x-4">
-                <div className="bg-carolina-blue rounded-full p-3">
-                  <Phone className="w-6 h-6 text-white" />
-                </div>
+              
+              <div className="flex items-center">
+                <MapPin className="w-6 h-6 text-carolina-blue mr-4" />
                 <div>
-                  <h4 className="font-semibold text-navy-blue mb-1">Phone</h4>
-                  <a 
-                    href="tel:+1-555-123-4567" 
-                    className="text-gray-600 hover:text-carolina-blue transition-colors"
-                  >
-                    +1 (555) 123-4567
-                  </a>
+                  <div className="font-semibold">Location</div>
+                  <div className="text-gray-300">Miami, FL</div>
                 </div>
               </div>
 
-              <div className="flex items-start space-x-4">
-                <div className="bg-carolina-blue rounded-full p-3">
-                  <MapPin className="w-6 h-6 text-white" />
-                </div>
+              <div className="flex items-center">
+                <Linkedin className="w-6 h-6 text-carolina-blue mr-4" />
                 <div>
-                  <h4 className="font-semibold text-navy-blue mb-1">Location</h4>
-                  <p className="text-gray-600">
-                    Charlotte, NC<br />
-                    United States
-                  </p>
+                  <div className="font-semibold">LinkedIn</div>
+                  <a href="#" className="text-carolina-blue hover:text-blue-300 transition-colors">
+                    Joshua Carmenate
+                  </a>
                 </div>
               </div>
             </div>
 
-            <div className="mt-8 p-6 bg-white rounded-lg shadow-lg">
-              <h4 className="font-semibold text-navy-blue mb-3">Investment Opportunities</h4>
-              <p className="text-gray-600 text-sm leading-relaxed">
-                If you're a business owner considering a partnership or exit opportunity, 
-                or an investor interested in our search fund, we welcome the conversation. 
-                Every inquiry is handled with the utmost confidentiality and professionalism.
+            <div className="mt-12 p-6 bg-white/10 rounded-lg">
+              <h4 className="font-bold text-lg mb-4">For Investors</h4>
+              <p className="text-gray-300 text-sm leading-relaxed">
+                Interested in learning more about search fund investment opportunities? 
+                We're actively building our investor network and would welcome the opportunity 
+                to discuss our approach and share our investment materials.
+              </p>
+            </div>
+
+            <div className="mt-6 p-6 bg-white/10 rounded-lg">
+              <h4 className="font-bold text-lg mb-4">For Business Owners</h4>
+              <p className="text-gray-300 text-sm leading-relaxed">
+                Considering a transition for your B2B SaaS business? We offer a unique alternative 
+                to traditional buyers, with a commitment to preserving your company's culture 
+                and values while driving sustainable growth.
               </p>
             </div>
           </div>
 
-          {/* Contact Form */}
-          <div className="bg-white p-8 rounded-lg shadow-lg">
-            <h3 className="text-2xl font-bold text-navy-blue mb-6">Send a Message</h3>
-            
-            <form className="space-y-6">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div>
-                  <label htmlFor="firstName" className="block text-sm font-medium text-gray-700 mb-2">
-                    First Name
-                  </label>
-                  <input
-                    type="text"
-                    id="firstName"
-                    name="firstName"
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-carolina-blue focus:border-transparent"
-                    placeholder="John"
-                  />
-                </div>
-                <div>
-                  <label htmlFor="lastName" className="block text-sm font-medium text-gray-700 mb-2">
-                    Last Name
-                  </label>
-                  <input
-                    type="text"
-                    id="lastName"
-                    name="lastName"
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-carolina-blue focus:border-transparent"
-                    placeholder="Smith"
-                  />
-                </div>
-              </div>
-
+          <div className="bg-white/10 rounded-xl p-8">
+            <h3 className="text-2xl font-bold mb-6">Send a Message</h3>
+            <form onSubmit={handleSubmit} className="space-y-6">
               <div>
-                <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                  Email Address
-                </label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-carolina-blue focus:border-transparent"
-                  placeholder="john@example.com"
-                />
-              </div>
-
-              <div>
-                <label htmlFor="company" className="block text-sm font-medium text-gray-700 mb-2">
-                  Company (Optional)
-                </label>
-                <input
+                <label htmlFor="name" className="block text-sm font-medium mb-2">Name</label>
+                <Input
+                  id="name"
                   type="text"
-                  id="company"
-                  name="company"
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-carolina-blue focus:border-transparent"
-                  placeholder="Company Name"
+                  value={formData.name}
+                  onChange={(e) => handleInputChange("name", e.target.value)}
+                  className="bg-white/20 border-white/30 text-white placeholder:text-gray-300 focus:ring-carolina-blue focus:border-carolina-blue"
+                  placeholder="Your full name"
+                  required
                 />
               </div>
-
+              
               <div>
-                <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
-                  Message
-                </label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows={5}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-carolina-blue focus:border-transparent"
-                  placeholder="Tell us about your business or investment interest..."
-                ></textarea>
+                <label htmlFor="email" className="block text-sm font-medium mb-2">Email</label>
+                <Input
+                  id="email"
+                  type="email"
+                  value={formData.email}
+                  onChange={(e) => handleInputChange("email", e.target.value)}
+                  className="bg-white/20 border-white/30 text-white placeholder:text-gray-300 focus:ring-carolina-blue focus:border-carolina-blue"
+                  placeholder="your.email@example.com"
+                  required
+                />
               </div>
-
-              <button
+              
+              <div>
+                <label htmlFor="subject" className="block text-sm font-medium mb-2">Subject</label>
+                <Select value={formData.subject} onValueChange={(value) => handleInputChange("subject", value)}>
+                  <SelectTrigger className="bg-white/20 border-white/30 text-white focus:ring-carolina-blue focus:border-carolina-blue">
+                    <SelectValue placeholder="Select a topic..." />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value="investor">Investment Opportunity</SelectItem>
+                    <SelectItem value="business-owner">Business Owner</SelectItem>
+                    <SelectItem value="partnership">Partnership</SelectItem>
+                    <SelectItem value="general">General Inquiry</SelectItem>
+                  </SelectContent>
+                </Select>
+              </div>
+              
+              <div>
+                <label htmlFor="message" className="block text-sm font-medium mb-2">Message</label>
+                <Textarea
+                  id="message"
+                  value={formData.message}
+                  onChange={(e) => handleInputChange("message", e.target.value)}
+                  className="bg-white/20 border-white/30 text-white placeholder:text-gray-300 focus:ring-carolina-blue focus:border-carolina-blue resize-none"
+                  placeholder="Tell us more about your inquiry..."
+                  rows={4}
+                  required
+                />
+              </div>
+              
+              <Button
                 type="submit"
-                className="w-full bg-gradient-to-r from-carolina-blue to-navy-blue text-white py-3 px-6 rounded-lg font-semibold hover:from-navy-blue hover:to-carolina-blue transition-all duration-300 flex items-center justify-center space-x-2"
+                disabled={isSubmitting}
+                className="w-full bg-carolina-blue hover:bg-blue-600 text-white font-semibold py-3 px-6"
               >
-                <span>Send Message</span>
-                <Send size={20} />
-              </button>
+                {isSubmitting ? "Sending..." : "Send Message"}
+              </Button>
             </form>
           </div>
         </div>
