@@ -7,8 +7,8 @@ export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navLinks = [
-    { href: "#about", label: "About Josh" },
     { href: "#approach", label: "Investment Approach" },
+    { href: "#about", label: "About Josh" },
     { href: "#process", label: "Our Process" },
     { href: "#contact", label: "Contact" },
   ];

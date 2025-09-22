@@ -5,50 +5,6 @@ import iguazuImage from "@assets/JC Iguazu_1758547997936.jpg";
 import familyImage from "@assets/family pic_1758547997936.jpg";
 
 export default function AboutJosh() {
-  const professionalExperience = [
-    {
-      period: "2023-Present",
-      company: "Base64.ai",
-      role: "VP, Head of Finance",
-      description: "Led finance and operations for intelligent automation software company serving Insurance, Banking, and Supply Chain industries. Drove 160%+ ARR growth to ~$2MM ARR."
-    },
-    {
-      period: "2021-2022",
-      company: "Muck Rack",
-      role: "Head of FP&A / Strategic Finance",
-      description: "Led all FP&A functions at PR software leader (~$45MM ARR). Owned GTM Finance, revenue org planning, and financial modeling that helped grow to $70MM+ ARR."
-    },
-    {
-      period: "2021-2022",
-      company: "Arrowroot Capital",
-      role: "Vice President",
-      description: "Led minority investments in Series B-D+ B2B SaaS businesses ($3MM-30MM+ ARR). Managed Miami office operations and sourced growth equity opportunities."
-    },
-    {
-      period: "2019-2021",
-      company: "Wharton/Lauder",
-      role: "MBA & MA International Studies",
-      description: "Dual-degree program combining business education with global perspective and language proficiency from UPenn's top-ranked business school."
-    },
-    {
-      period: "2018-2019",
-      company: "WCAS",
-      role: "Associate",
-      description: "Large cap private equity focused on Healthcare and Technology investments at one of Wall Street's oldest PE firms. Learned fundamentals of SaaS investing."
-    },
-    {
-      period: "2016-2018",
-      company: "Audax Private Equity",
-      role: "Associate",
-      description: "Deal team associate driving transaction execution on 8 closed transactions at $15B+ middle market PE firm. Led commercial diligence and M&A negotiations."
-    },
-    {
-      period: "2014-2016",
-      company: "TIAA-Nuveen (Churchill)",
-      role: "Analyst",
-      description: "Private equity & junior debt analyst at U.S.'s largest private pension fund. Contributed to underwriting $350MM+ in transactions."
-    }
-  ];
 
   return (
     <section id="about" className="py-20 bg-white">
@@ -103,23 +59,6 @@ export default function AboutJosh() {
           </div>
         </div>
 
-        <div className="bg-navy-blue rounded-2xl p-8 lg:p-12 text-white">
-          <h3 className="text-3xl font-bold mb-8 text-center">Professional Journey</h3>
-          <div className="space-y-8">
-            {professionalExperience.map((role, index) => (
-              <div key={index} className="flex flex-col lg:flex-row lg:items-center">
-                <div className="lg:w-1/4 mb-4 lg:mb-0">
-                  <div className="text-carolina-blue font-bold text-lg">{role.period}</div>
-                  <div className="text-sm text-gray-300">{role.company}</div>
-                </div>
-                <div className="lg:w-3/4">
-                  <h4 className="font-bold text-xl mb-2">{role.role}</h4>
-                  <p className="text-gray-300">{role.description}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
 
         <div className="mt-16">
           <h3 className="text-3xl font-bold text-navy-blue mb-8 text-center">More on Joshua:</h3>

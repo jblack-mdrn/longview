@@ -14,9 +14,9 @@ export default function Home() {
     <div className="font-inter text-gray-900 bg-white min-h-screen">
       <Navigation />
       <Hero />
-      <AboutJosh />
       <ComparisonTable />
       <InvestmentApproach />
+      <AboutJosh />
       <OurProcess />
       <MeetPartners />
       <ReferralSection />
