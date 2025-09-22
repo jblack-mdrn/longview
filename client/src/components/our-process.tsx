@@ -1,4 +1,32 @@
 export default function OurProcess() {
+  const processSteps = [
+    {
+      time: "30 min",
+      title: "Intro Call - Get to know each other and discuss your goals",
+      description: ""
+    },
+    {
+      time: "7 days",
+      title: "Meet in Person and submit initial offer",
+      description: "Learn more about your business and future plans"
+    },
+    {
+      time: "14 days",
+      title: "Letter of Intent",
+      description: "Agree on price and key terms"
+    },
+    {
+      time: "100 days",
+      title: "Diligence and Transition Planning",
+      description: "Deep dive together to set up a successful transition"
+    },
+    {
+      time: "✓",
+      title: "Deal Closed",
+      description: "(120 days from initial intro call)"
+    }
+  ];
+
   return (
     <section id="process" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -6,66 +34,30 @@ export default function OurProcess() {
           <h2 className="text-4xl font-bold text-navy-blue mb-4">Our Process - Efficient and Smooth</h2>
         </div>
 
-        <div className="grid md:grid-cols-5 gap-8 items-center">
-          {/* 30 min */}
-          <div className="text-center">
-            <div className="w-20 h-20 bg-carolina-blue rounded-full flex items-center justify-center mx-auto mb-4 text-white font-bold text-lg">
-              30 min
+        <div className="max-w-4xl mx-auto">
+          <div className="relative">
+            {/* Vertical connecting line */}
+            <div className="absolute left-1/2 transform -translate-x-1/2 w-1 bg-carolina-blue h-full"></div>
+            
+            <div className="space-y-12">
+              {processSteps.map((step, index) => (
+                <div key={index} className="relative flex items-center">
+                  {/* Timeline dot */}
+                  <div className="flex-shrink-0 w-20 h-20 bg-carolina-blue rounded-full flex items-center justify-center text-white font-bold text-lg relative z-10 mx-auto">
+                    {step.time}
+                  </div>
+                  
+                  {/* Content */}
+                  <div className={`w-full ${index % 2 === 0 ? 'lg:pr-12 lg:text-right' : 'lg:pl-12 lg:text-left'} text-center lg:absolute ${index % 2 === 0 ? 'lg:right-1/2 lg:mr-10' : 'lg:left-1/2 lg:ml-10'} lg:w-1/2`}>
+                    <h4 className="font-bold text-navy-blue mb-2 text-lg">{step.title}</h4>
+                    {step.description && (
+                      <p className="text-gray-600 text-sm">{step.description}</p>
+                    )}
+                  </div>
+                </div>
+              ))}
             </div>
-            <h4 className="font-bold text-navy-blue mb-2 text-lg">Intro Call - Get to know each other and discuss your goals</h4>
           </div>
-
-          {/* Arrow */}
-          <div className="hidden md:flex justify-center">
-            <div className="w-0 h-0 border-l-[15px] border-l-transparent border-r-[15px] border-r-transparent border-t-[20px] border-t-carolina-blue transform rotate-90"></div>
-          </div>
-
-          {/* 7 days */}
-          <div className="text-center">
-            <div className="w-20 h-20 bg-carolina-blue rounded-full flex items-center justify-center mx-auto mb-4 text-white font-bold text-lg">
-              7 days
-            </div>
-            <h4 className="font-bold text-navy-blue mb-2 text-lg">Meet in Person and submit initial offer</h4>
-            <p className="text-gray-600 text-sm">Learn more about your business and future plans</p>
-          </div>
-
-          {/* Arrow */}
-          <div className="hidden md:flex justify-center">
-            <div className="w-0 h-0 border-l-[15px] border-l-transparent border-r-[15px] border-r-transparent border-t-[20px] border-t-carolina-blue transform rotate-90"></div>
-          </div>
-
-          {/* 14 days */}
-          <div className="text-center">
-            <div className="w-20 h-20 bg-carolina-blue rounded-full flex items-center justify-center mx-auto mb-4 text-white font-bold text-lg">
-              14 days
-            </div>
-            <h4 className="font-bold text-navy-blue mb-2 text-lg">Letter of Intent</h4>
-            <p className="text-gray-600 text-sm">Agree on price and key terms</p>
-          </div>
-        </div>
-
-        <div className="mt-16 grid md:grid-cols-2 gap-8 items-center">
-          {/* 100 days */}
-          <div className="text-center">
-            <div className="w-20 h-20 bg-carolina-blue rounded-full flex items-center justify-center mx-auto mb-4 text-white font-bold text-lg">
-              100 days
-            </div>
-            <h4 className="font-bold text-navy-blue mb-2 text-lg">Diligence and Transition Planning</h4>
-            <p className="text-gray-600 text-sm">Deep dive together to set up a successful transition</p>
-          </div>
-
-          {/* Arrow */}
-          <div className="hidden md:flex justify-center">
-            <div className="w-0 h-0 border-l-[15px] border-l-transparent border-r-[15px] border-r-transparent border-t-[20px] border-t-carolina-blue transform rotate-90"></div>
-          </div>
-        </div>
-
-        <div className="mt-16 text-center">
-          <div className="w-24 h-24 bg-gradient-to-br from-carolina-blue to-navy-blue rounded-full flex items-center justify-center mx-auto mb-6 text-white font-bold text-xl">
-            ✓
-          </div>
-          <h3 className="text-2xl font-bold text-navy-blue mb-2">Deal Closed</h3>
-          <p className="text-gray-600">(120 days from initial intro call)</p>
         </div>
       </div>
     </section>
