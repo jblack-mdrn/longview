@@ -9,7 +9,7 @@ export default function Navigation() {
   const navLinks = [
     { href: "#about", label: "About Josh" },
     { href: "#approach", label: "Investment Approach" },
-    { href: "#search-fund", label: "Search Fund Overview" },
+    { href: "#process", label: "Our Process" },
     { href: "#contact", label: "Contact" },
   ];
 

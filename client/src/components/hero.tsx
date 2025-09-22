@@ -18,11 +18,21 @@ export default function Hero() {
           <p className="text-2xl text-carolina-blue font-medium mb-8 italic">
             A clear path from acquisition to acceleration
           </p>
-          <p className="text-xl text-gray-700 mb-12 leading-relaxed max-w-3xl mx-auto">
-            Partnering with exceptional B2B SaaS businesses through a disciplined search fund approach. 
-            Led by <span className="font-semibold text-navy-blue">Joshua Carmenate</span>, combining 
-            deep investment expertise with hands-on operating experience.
-          </p>
+          <div className="mb-12">
+            <h2 className="text-3xl font-bold text-navy-blue mb-6">Who we are</h2>
+            <p className="text-xl text-gray-700 mb-6 leading-relaxed max-w-3xl mx-auto">
+              At Longview Street Partners, we're entrepreneurs who see your business not just as an asset, but as a legacy.
+            </p>
+            <p className="text-xl text-gray-700 mb-6 leading-relaxed max-w-3xl mx-auto">
+              Longview Street Partners is led by Managing Partner, Joshua Carmenate, an entrepreneur with more than a decade of investing and operating experience (most recently as Head of Finance and Operations of a high growth SaaS co). Partnered with seasoned entrepreneurs who have successfully led and scaled software companies, Joshua Carmenate formed Longview Street Partners to find and enhance the operational excellence of one small to medium-sized software business.
+            </p>
+            <p className="text-xl text-gray-700 mb-6 leading-relaxed max-w-3xl mx-auto">
+              As Managing Partner, my role is to be a long-term steward of the unique business you created, preserving what makes your business special while driving sustainable growth for customers, employees, vendors, and shareholders.
+            </p>
+            <p className="text-2xl font-bold text-carolina-blue text-center mb-8">
+              Your legacy is our mission.
+            </p>
+          </div>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Button
               onClick={() => handleNavClick("#about")}

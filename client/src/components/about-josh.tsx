@@ -1,5 +1,8 @@
 import { User, TrendingUp, Beaker } from "lucide-react";
 import joshImage from "@assets/Josh Image_1755622763720.jpg";
+import scubaDivingImage from "@assets/scuba diving pic_1758547997935.jpg";
+import iguazuImage from "@assets/JC Iguazu_1758547997936.jpg";
+import familyImage from "@assets/family pic_1758547997936.jpg";
 
 export default function AboutJosh() {
   const professionalExperience = [
@@ -72,9 +75,8 @@ export default function AboutJosh() {
             </div>
             <h3 className="text-xl font-bold text-navy-blue mb-4">Personal Foundation</h3>
             <p className="text-gray-600 leading-relaxed">
-              Born and raised in Miami to Cuban-American parents who immigrated in the 1960s to escape an authoritarian regime. 
-              First in his family to attend university, graduating from UNC with Beta Gamma Sigma Honors. 
-              A true "third culture kid" with deep appreciation for diverse perspectives and the value of hard work.
+              Raised in Miami, FL and North Carolina<br/>
+              Received a BSBA from UNC Chapel Hill and an MBA from Wharton at UPenn
             </p>
           </div>
 
@@ -84,10 +86,8 @@ export default function AboutJosh() {
             </div>
             <h3 className="text-xl font-bold text-navy-blue mb-4">Investment Expertise</h3>
             <p className="text-gray-600 leading-relaxed">
-              Extensive private equity experience across TIAA-Nuveen ($350MM+ transactions), 
-              Audax Private Equity (8 closed transactions including RelaDyne platform investment), 
-              WCAS (Healthcare & Technology focus), and Arrowroot Capital (B2B SaaS growth equity). 
-              Wharton MBA with Lauder Program dual-degree.
+              8+ years in private equity and growth equity (3+ years in software)<br/>
+              Successfully closed 10+ acquisitions and financings
             </p>
           </div>
 
@@ -97,9 +97,8 @@ export default function AboutJosh() {
             </div>
             <h3 className="text-xl font-bold text-navy-blue mb-4">Operating Leadership</h3>
             <p className="text-gray-600 leading-relaxed">
-              VP, Head of Finance at Base64.ai (intelligent automation software) and Head of FP&A at Muck Rack (PR software leader). 
-              Led finance, operations, FP&A, and strategic initiatives. 
-              Deep operational knowledge of B2B SaaS business models, scaling, and value creation from ground up.
+              Head of FP&A / Strategic Finance at horizontal SaaS co, helped scale from $45MM to $70MM ARR<br/>
+              Head of Finance & Ops at an early stage vertical SaaS co, helped grow the business grow 160%+
             </p>
           </div>
         </div>
@@ -122,14 +121,55 @@ export default function AboutJosh() {
           </div>
         </div>
 
-        <div className="mt-16 text-center">
-          <div className="bg-gradient-to-r from-carolina-blue to-navy-blue rounded-xl p-8 text-white">
-            <h3 className="text-2xl font-bold mb-4">Global Experience</h3>
-            <p className="text-lg leading-relaxed max-w-4xl mx-auto">
-              Through UNC's prestigious GLOBE program (tricontinental exchange with Copenhagen Business School and Chinese University of Hong Kong), 
-              Joshua has lived on four continents and visited over 50 countries. This global perspective, combined with his "third culture kid" 
-              background, makes him particularly adept at building relationships across cultures and navigating ambiguous territory - 
-              skills that serve him well in search and business building.
+        <div className="mt-16">
+          <h3 className="text-3xl font-bold text-navy-blue mb-8 text-center">More on Joshua:</h3>
+          <div className="bg-white rounded-2xl p-8 lg:p-12 shadow-lg">
+            <p className="text-gray-700 mb-6 leading-relaxed">
+              Joshua Carmenate is the Managing Partner, and dedicated entrepreneur behind Longview Street Partners. Born and raised in Miami, FL to Cuban-American parents who immigrated in the 1960s with few belongings or financial resources. Joshua thus learned the value of hard-work and perseverance from a young age, as his parents worked tirelessly to provide a life of opportunity for Joshua and his two sisters, despite lacking advanced education. A "third culture kid", Joshua possesses a deep appreciation for diverse perspectives and the value of hard work.
+            </p>
+            <p className="text-gray-700 mb-6 leading-relaxed">
+              First in his family to attend university, Joshua graduated from UNC Chapel Hill with a BS in Business Administration where he received Beta Gamma Sigma Honors. He also completed his MBA at Wharton at UPenn.
+            </p>
+            <p className="text-gray-700 mb-6 leading-relaxed">
+              Joshua's professional experience includes 8+ years of working in private equity and growth equity, investing in a range of business models (industrial, services, healthcare) before he specialized in software. He has successfully closed 10+ acquisitions and financings in his career. This experience built a foundation of financial valuation, strategic planning, and performance optimization, and enables Joshua to fulfill the promise of successfully completing an acquisition through a successful partnership.
+            </p>
+            <p className="text-gray-700 mb-6 leading-relaxed">
+              After investing in software for several years, Joshua decided he wanted to build businesses as an operator. His first operating role was as Head of FP&A / Strategic Finance for a horizontal software company in the Public Relations space, which he helped scale from $45MM to $70MM+ ARR. In that role, he led the company's budgeting, go-to-market finance, and strategic financial planning. He then undertook the challenge of leading finance and operations for an early-stage, high growth vertical SaaS company.
+            </p>
+            <p className="text-gray-700 mb-8 leading-relaxed">
+              Nowadays, outside the office you can find Joshua scuba diving, trekking, wine tasting, playing basketball (he played at AAU Division 1 level in high school), or planning his next international trip with friends (still ~150 countries and cultures left to explore!).
+            </p>
+            
+            {/* Personal Photos Section */}
+            <div className="grid md:grid-cols-3 gap-6 mt-8">
+              <div className="text-center">
+                <img 
+                  src={scubaDivingImage} 
+                  alt="Joshua scuba diving" 
+                  className="w-full h-64 object-cover rounded-lg shadow-md mb-3"
+                />
+                <p className="text-sm text-gray-600 italic">Scuba diving adventure</p>
+              </div>
+              <div className="text-center">
+                <img 
+                  src={iguazuImage} 
+                  alt="Joshua at Iguazu Falls" 
+                  className="w-full h-64 object-cover rounded-lg shadow-md mb-3"
+                />
+                <p className="text-sm text-gray-600 italic">Exploring Iguazu Falls</p>
+              </div>
+              <div className="text-center">
+                <img 
+                  src={familyImage} 
+                  alt="Joshua with family" 
+                  className="w-full h-64 object-cover rounded-lg shadow-md mb-3"
+                />
+                <p className="text-sm text-gray-600 italic">Family time at the cliffs</p>
+              </div>
+            </div>
+            
+            <p className="text-gray-700 mt-8 leading-relaxed">
+              With his diverse experience spanning investment analysis/transaction execution and operating leadership, Joshua brings a unique and well-rounded perspective to acquiring and operating a software business. Joshua is thrilled for the opportunity to learn more about you and your unique software business to potentially affect a successful partnership as its new steward.
             </p>
           </div>
         </div>

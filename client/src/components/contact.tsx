@@ -64,7 +64,7 @@ export default function Contact() {
                 <Mail className="w-6 h-6 text-carolina-blue mr-4" />
                 <div>
                   <div className="font-semibold">Email</div>
-                  <a href="mailto:josh@longviewstreetpartners.com" className="text-carolina-blue hover:text-blue-300 transition-colors">josh@longviewstreetpartners.co</a>
+                  <a href="mailto:joshua@longviewstreet.co" className="text-carolina-blue hover:text-blue-300 transition-colors">joshua@longviewstreet.co</a>
                 </div>
               </div>
               
@@ -82,7 +82,7 @@ export default function Contact() {
             <div className="mt-12 p-6 bg-white/10 rounded-lg">
               <h4 className="font-bold text-lg mb-4">For Investors</h4>
               <p className="text-gray-300 text-sm leading-relaxed">
-                Interested in learning more about search fund investment opportunities? 
+                Interested in learning more about investment opportunities? 
                 We're actively building our investor network and would welcome the opportunity 
                 to discuss our approach and share our investment materials.
               </p>
