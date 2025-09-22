@@ -1,15 +1,60 @@
 export default function MeetPartners() {
   const partners = [
-    "Kurt Leedy, Co-founder of Miramar Equity Partners and 13 years at Ridgemont Equity Partners",
-    "Michael Aubrey, Partner at Shore Capital, former CEO of Mission Veterinary Partners and former CEO of StatLab Medical Products",
-    "Dustin Sellers, Co-founder of Next Coast Legacy and former CEO of ProService, and Anthony Walker, Co-founder of Next Coast Legacy and former hedge funds and Goldman Sachs investment professional",
-    "Carlos Saez, Co-founder of The Operand Group",
-    "Lacey Wismer, Founder and Managing Partner at Hunter Search Capital",
-    "Brad Brown, Managing Director of Applied Equity and Senior Partner Emeritus of McKinsey & Company",
-    "Will Thorndike, Founder of Housatonic Partners",
-    "Garret Levey, Member of Board of Directors and former Co-CEO of Nuqleous",
-    "Eric Giesecke, CEO at Planet DDS",
-    "Several others successful investors and operators"
+    {
+      name: "Kurt Leedy",
+      description: "Co-founder of Miramar Equity Partners and 13 years at Ridgemont Equity Partners",
+      website: "https://miramarequity.com/kurt-leedy.php"
+    },
+    {
+      name: "Michael Aubrey",
+      description: "Partner at Shore Capital, former CEO of Mission Veterinary Partners and former CEO of StatLab Medical Products",
+      website: "https://www.shorecp.com/people/michael-aubrey-2"
+    },
+    {
+      name: "Dustin Sellers",
+      description: "Co-founder of Next Coast Legacy and former CEO of ProService",
+      website: "https://www.nextcoastlegacy.com/people/dustin-sellers"
+    },
+    {
+      name: "Anthony Walker", 
+      description: "Co-founder of Next Coast Legacy and former hedge funds and Goldman Sachs investment professional",
+      website: "https://www.nextcoastlegacy.com/people/anthony-walker"
+    },
+    {
+      name: "Carlos Saez",
+      description: "Co-founder of The Operand Group",
+      website: "https://www.linkedin.com/in/carlos-saez-ab63765/details/experience/"
+    },
+    {
+      name: "Lacey Wismer",
+      description: "Founder and Managing Partner at Hunter Search Capital",
+      website: "https://www.linkedin.com/in/laceywismer/"
+    },
+    {
+      name: "Brad Brown",
+      description: "Managing Director of Applied Equity and Senior Partner Emeritus of McKinsey & Company",
+      website: "https://www.applied-equity.com/team"
+    },
+    {
+      name: "Will Thorndike",
+      description: "Founder of Housatonic Partners",
+      website: "https://www.linkedin.com/in/will-thorndike-8939625/"
+    },
+    {
+      name: "Garret Levey",
+      description: "Member of Board of Directors and former Co-CEO of Nuqleous",
+      website: "https://www.linkedin.com/in/garrett-levey/"
+    },
+    {
+      name: "Eric Giesecke",
+      description: "CEO at Planet DDS",
+      website: "https://www.linkedin.com/in/eric-giesecke-5657513/"
+    },
+    {
+      name: "Several others",
+      description: "successful investors and operators",
+      website: null
+    }
   ];
 
   return (
@@ -27,7 +72,21 @@ export default function MeetPartners() {
             {partners.map((partner, index) => (
               <div key={index} className="flex items-start">
                 <div className="w-3 h-3 bg-carolina-blue rounded-full mt-2 mr-4 flex-shrink-0"></div>
-                <p className="text-gray-700 leading-relaxed">{partner}</p>
+                <p className="text-gray-700 leading-relaxed">
+                  {partner.website ? (
+                    <a 
+                      href={partner.website} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="text-carolina-blue hover:text-navy-blue font-semibold underline decoration-2 underline-offset-2 transition-colors duration-200"
+                    >
+                      {partner.name}
+                    </a>
+                  ) : (
+                    <span className="font-semibold text-navy-blue">{partner.name}</span>
+                  )}
+                  , {partner.description}
+                </p>
               </div>
             ))}
           </div>
