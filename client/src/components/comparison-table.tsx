@@ -40,9 +40,7 @@ export default function ComparisonTable() {
             </div>
 
             {/* Post-Acquisition Operating Structure Row */}
-            <div className="bg-gray-50 p-6 font-semibold text-navy-blue border-b border-gray-200">
-              Post-Acquisition Operating Structure
-            </div>
+            <div className="bg-gray-50 p-6 font-semibold text-navy-blue border-b border-gray-200">Post-Acquisition</div>
             <div className="bg-white p-6 text-gray-800 border-b border-gray-200 border-l-4 border-r-4 border-carolina-blue">
               Flexible, needs of the business are priority
             </div>
