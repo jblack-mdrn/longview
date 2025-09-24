@@ -9,7 +9,7 @@ export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navLinks = [
-    { href: "#approach", label: "Investment Approach" },
+    { href: "#why-longview", label: "Why Longview Street Partners" },
     { href: "#about", label: "Who we are" },
     { href: "#process", label: "Our Process" },
     { href: "#contact", label: "Contact" },
