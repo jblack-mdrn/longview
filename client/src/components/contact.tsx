@@ -50,10 +50,7 @@ export default function Contact() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold mb-4">Let's Connect</h2>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Interested in learning more about Longview Street Partners? 
-            We'd love to hear from you.
-          </p>
+          <p className="text-xl text-gray-300 max-w-3xl mx-auto">If you know a wonderful software company that we should meet, we'd be thrilled to speak</p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 items-start">
