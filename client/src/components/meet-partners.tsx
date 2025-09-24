@@ -83,7 +83,9 @@ export default function MeetPartners() {
                       {partner.name}
                     </a>
                   ) : (
-                    <span className="font-semibold text-navy-blue">{partner.name}</span>
+                    <span className={partner.name === "Several other successful investors and operators" ? "text-gray-700" : "font-semibold text-navy-blue"}>
+                      {partner.name}
+                    </span>
                   )}
                   , {partner.description}
                 </p>
