@@ -8,9 +8,10 @@ export default function InvestmentApproach() {
           <h2 className="text-4xl font-bold text-navy-blue mb-4">Who we partner with</h2>
         </div>
 
+        <h3 className="font-bold text-navy-blue mb-12 text-[25px] text-center max-w-5xl mx-auto">Focused on partnering with founders of exceptional B2B SaaS businesses with the following characteristics</h3>
+        
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
           <div>
-            <h3 className="font-bold text-navy-blue mb-6 text-[25px] text-center">Focused on partnering with founders of exceptional B2B SaaS businesses with the following characteristics</h3>
             <div className="space-y-6">
               <div className="flex items-start">
                 <div className="w-2 h-2 bg-carolina-blue rounded-full mt-3 mr-4"></div>
