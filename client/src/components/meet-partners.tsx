@@ -51,8 +51,8 @@ export default function MeetPartners() {
       website: "https://www.linkedin.com/in/eric-giesecke-5657513/"
     },
     {
-      name: "Several others",
-      description: "successful investors and operators",
+      name: "Several other successful investors and operators",
+      description: "",
       website: null
     }
   ];
