@@ -32,9 +32,7 @@ export default function ComparisonTable() {
             <div className="bg-white p-6 text-gray-800 border-b border-gray-200 border-l-4 border-r-4 border-carolina-blue">
               Operate your company for the long-term
             </div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200">
-              Focused solely on financial return
-            </div>
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200">Focused on financial return</div>
             <div className="bg-white p-6 text-gray-800 border-b border-gray-200">
               Focused solely on financial return
             </div>
