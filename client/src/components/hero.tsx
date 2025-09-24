@@ -29,9 +29,7 @@ export default function Hero() {
             <p className="text-xl text-gray-700 mb-6 leading-relaxed max-w-3xl mx-auto">
               As Managing Partner, my role is to be a long-term steward of the unique business you created, preserving what makes your business special while driving sustainable growth for customers, employees, vendors, and shareholders.
             </p>
-            <p className="text-2xl font-bold text-carolina-blue text-center mb-8">
-              Your legacy is our mission.
-            </p>
+            <p className="text-2xl font-bold text-carolina-blue text-center mb-8">Your legacy is our mission</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Button
