@@ -61,10 +61,16 @@ export default function AboutJosh() {
               <Beaker className="w-6 h-6 text-white" />
             </div>
             <h3 className="text-xl font-bold text-navy-blue mb-4">Operating Leadership</h3>
-            <p className="text-gray-600 leading-relaxed">
-              Head of FP&A / Strategic Finance at horizontal SaaS co, helped scale from $45MM to $70MM ARR<br/>
-              Head of Finance & Ops at an early stage vertical SaaS co, helped grow the business grow 160%+
-            </p>
+            <ul className="text-gray-600 leading-relaxed space-y-2">
+              <li className="flex items-start">
+                <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                Head of FP&A / Strategic Finance at horizontal SaaS co, helped scale from $45MM to $70MM ARR
+              </li>
+              <li className="flex items-start">
+                <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                Head of Finance & Ops at an early stage vertical SaaS co, helped grow the business grow 160%+
+              </li>
+            </ul>
           </div>
         </div>
 
