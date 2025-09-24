@@ -87,7 +87,7 @@ export default function MeetPartners() {
                       {partner.name}
                     </span>
                   )}
-                  , {partner.description}
+                  {partner.description && `, ${partner.description}`}
                 </p>
               </div>
             ))}
