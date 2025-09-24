@@ -39,7 +39,7 @@ export default function AboutJosh() {
             </div>
             <h3 className="text-xl font-bold text-navy-blue mb-4">Investment Expertise</h3>
             <p className="text-gray-600 leading-relaxed">
-              8+ years in private equity and growth equity (3+ years in software)<br/>
+              8+ years in private equity and growth equity<br/>
               Successfully closed 10+ acquisitions and financings
             </p>
           </div>
