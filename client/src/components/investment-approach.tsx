@@ -86,62 +86,6 @@ export default function InvestmentApproach() {
           </div>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
-          <div className="text-center bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow duration-300">
-            <div className="w-16 h-16 bg-carolina-blue rounded-full flex items-center justify-center mx-auto mb-6">
-              <Search className="w-8 h-8 text-white" />
-            </div>
-            <h3 className="text-xl font-bold text-navy-blue mb-4">Disciplined Sourcing</h3>
-            <p className="text-gray-600">
-              Systematic approach to identifying exceptional businesses with strong fundamentals 
-              and growth potential. Leveraging network across PE, VC, and operating communities.
-            </p>
-          </div>
-
-          <div className="text-center bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow duration-300">
-            <div className="w-16 h-16 bg-carolina-blue rounded-full flex items-center justify-center mx-auto mb-6">
-              <BarChart3 className="w-8 h-8 text-white" />
-            </div>
-            <h3 className="text-xl font-bold text-navy-blue mb-4">Rigorous Diligence</h3>
-            <p className="text-gray-600">
-              Comprehensive analysis leveraging both investment and operating expertise 
-              to assess opportunities. Deep dive into unit economics, market dynamics, and growth drivers.
-            </p>
-          </div>
-
-          <div className="text-center bg-white rounded-xl p-8 shadow-sm hover:shadow-lg transition-shadow duration-300">
-            <div className="w-16 h-16 bg-carolina-blue rounded-full flex items-center justify-center mx-auto mb-6">
-              <Zap className="w-8 h-8 text-white" />
-            </div>
-            <h3 className="text-xl font-bold text-navy-blue mb-4">Value Creation</h3>
-            <p className="text-gray-600">
-              Hands-on approach to accelerating growth through operational improvements, 
-              GTM optimization, and strategic initiatives. Focus on sustainable, long-term value.
-            </p>
-          </div>
-        </div>
-
-        <div className="mt-16 bg-white rounded-2xl p-8 lg:p-12">
-          <h3 className="text-3xl font-bold text-navy-blue mb-8 text-center">Investment Thesis Highlights</h3>
-          <div className="grid md:grid-cols-2 gap-8">
-            <div>
-              <h4 className="text-xl font-bold text-navy-blue mb-4">VC/Growth Equity GTM Optimization</h4>
-              <p className="text-gray-600 leading-relaxed">
-                Many B2B SaaS companies underperform VC expectations due to inefficient go-to-market strategies. 
-                Joshua's operating experience in revenue strategy and ops positions him to identify and fix these issues, 
-                creating compelling acquisition opportunities at attractive valuations.
-              </p>
-            </div>
-            <div>
-              <h4 className="text-xl font-bold text-navy-blue mb-4">Operational Value Creation</h4>
-              <p className="text-gray-600 leading-relaxed">
-                With hands-on experience scaling B2B SaaS companies from the ground up, Joshua brings practical 
-                knowledge of financial planning, revenue operations, and organizational design that drives 
-                sustainable growth and enterprise value creation.
-              </p>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );
