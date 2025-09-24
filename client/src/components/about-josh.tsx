@@ -118,7 +118,7 @@ export default function AboutJosh() {
                   alt="Joshua with family" 
                   className="w-full h-64 object-cover rounded-lg shadow-md mb-3"
                 />
-                <p className="text-sm text-gray-600 italic">Family time at the cliffs</p>
+                <p className="text-sm text-gray-600 italic">Family time at the Cliffs of Moher, Ireland</p>
               </div>
             </div>
             
