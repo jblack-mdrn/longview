@@ -2,8 +2,8 @@ export default function OurProcess() {
   const processSteps = [
     {
       time: "30 min",
-      title: "Intro Call - Get to know each other and discuss your goals",
-      description: ""
+      title: "Intro Call",
+      description: "Get to know each other and discuss your goals"
     },
     {
       time: "7 days",
