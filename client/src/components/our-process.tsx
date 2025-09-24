@@ -7,8 +7,8 @@ export default function OurProcess() {
     },
     {
       time: "7 days",
-      title: "Meet in Person and submit initial offer",
-      description: "Learn more about your business and future plans"
+      title: "Meet in Person",
+      description: "Learn more about your business and future plans; submit initial offer"
     },
     {
       time: "14 days",
