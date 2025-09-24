@@ -76,14 +76,7 @@ export default function Contact() {
               
             </div>
 
-            <div className="mt-12 p-6 bg-white/10 rounded-lg">
-              <h4 className="font-bold text-lg mb-4">For Investors</h4>
-              <p className="text-gray-300 text-sm leading-relaxed">
-                Interested in learning more about investment opportunities? 
-                We're actively building our investor network and would welcome the opportunity 
-                to discuss our approach and share our investment materials.
-              </p>
-            </div>
+            
 
             <div className="mt-6 p-6 bg-white/10 rounded-lg">
               <h4 className="font-bold text-lg mb-4">For Business Owners</h4>
