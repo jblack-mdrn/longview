@@ -10,7 +10,7 @@ export default function InvestmentApproach() {
 
         <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
           <div>
-            <h3 className="text-3xl font-bold text-navy-blue mb-6">Our Focus</h3>
+            <h3 className="text-3xl font-bold text-navy-blue mb-6">Focused on partnering with founders of exceptional B2B SaaS businesses with the following characteristics</h3>
             <div className="space-y-6">
               <div className="flex items-start">
                 <div className="w-2 h-2 bg-carolina-blue rounded-full mt-3 mr-4"></div>
