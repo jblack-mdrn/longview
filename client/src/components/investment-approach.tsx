@@ -5,7 +5,7 @@ export default function InvestmentApproach() {
     <section id="approach" className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold text-navy-blue mb-4">Investment Approach</h2>
+          <h2 className="text-4xl font-bold text-navy-blue mb-4">Who we partner with</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Focused on acquiring and accelerating exceptional B2B SaaS businesses 
             through disciplined analysis and hands-on value creation.
