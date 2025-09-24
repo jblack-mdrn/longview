@@ -38,10 +38,16 @@ export default function AboutJosh() {
               <TrendingUp className="w-6 h-6 text-white" />
             </div>
             <h3 className="text-xl font-bold text-navy-blue mb-4">Investment Expertise</h3>
-            <p className="text-gray-600 leading-relaxed">
-              8+ years in private equity and growth equity<br/>
-              Successfully closed 10+ acquisitions and financings
-            </p>
+            <ul className="text-gray-600 leading-relaxed space-y-2">
+              <li className="flex items-start">
+                <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                8+ years in private equity and growth equity
+              </li>
+              <li className="flex items-start">
+                <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                Successfully closed 10+ acquisitions and financings
+              </li>
+            </ul>
           </div>
 
           <div className="bg-gray-50 rounded-xl p-8 hover:shadow-lg transition-shadow duration-300">
