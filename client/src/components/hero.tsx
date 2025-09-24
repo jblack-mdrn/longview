@@ -9,7 +9,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="pt-24 pb-20 bg-gradient-to-br from-white to-gray-50">
+    <section className="pt-32 pb-20 bg-gradient-to-br from-white to-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="text-5xl lg:text-7xl font-bold text-navy-blue leading-tight mb-6">
