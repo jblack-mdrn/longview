@@ -33,9 +33,7 @@ export default function ComparisonTable() {
               Operate your company for the long-term
             </div>
             <div className="bg-white p-6 text-gray-800 border-b border-gray-200">Focused on financial return</div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200">
-              Focused solely on financial return
-            </div>
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200">Focused on financial return</div>
 
             {/* Post-Acquisition Operating Structure Row */}
             <div className="bg-gray-50 p-6 font-semibold text-navy-blue border-b border-gray-200">Post-Acquisition</div>
