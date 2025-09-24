@@ -18,10 +18,7 @@ export default function AboutJosh() {
             />
             <h2 className="text-4xl font-bold text-navy-blue mb-4">About Joshua Carmenate</h2>
           </div>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            A unique combination of investment expertise and operating experience, 
-            focused on accelerating B2B SaaS businesses.
-          </p>
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto">A unique combination of investment expertise and operating experience, focused on accelerating B2B SaaS businesses</p>
         </div>
 
         <div className="grid lg:grid-cols-3 gap-8 mb-16">
