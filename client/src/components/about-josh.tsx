@@ -102,7 +102,7 @@ export default function AboutJosh() {
                   alt="Joshua scuba diving" 
                   className="w-full h-64 object-cover rounded-lg shadow-md mb-3"
                 />
-                <p className="text-sm text-gray-600 italic">Scuba diving adventure</p>
+                <p className="text-sm text-gray-600 italic">Scuba diving in St. Croix, USVI</p>
               </div>
               <div className="text-center">
                 <img 
