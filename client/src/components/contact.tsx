@@ -25,16 +25,32 @@ export default function Contact() {
     setIsSubmitting(true);
 
     try {
-      // Simulate form submission
-      await new Promise(resolve => setTimeout(resolve, 1000));
-      
-      toast({
-        title: "Message sent successfully!",
-        description: "Thank you for your interest. We'll get back to you soon.",
+      const formData_encoded = new FormData();
+      formData_encoded.append('name', formData.name);
+      formData_encoded.append('email', formData.email);
+      formData_encoded.append('subject', formData.subject);
+      formData_encoded.append('message', formData.message);
+      formData_encoded.append('_replyto', formData.email);
+
+      const response = await fetch("https://formspree.io/joshua@longviewstreet.co", {
+        method: "POST",
+        body: formData_encoded,
       });
 
-      setFormData({ name: "", email: "", subject: "", message: "" });
+      console.log('Formspree response:', response.status, response.statusText);
+
+      if (response.ok) {
+        toast({
+          title: "Message sent successfully!",
+          description: "Thank you for your interest. We'll get back to you soon.",
+        });
+        setFormData({ name: "", email: "", subject: "", message: "" });
+      } else {
+        console.error('Formspree error:', await response.text());
+        throw new Error(`Failed to send message: ${response.status}`);
+      }
     } catch (error) {
+      console.error('Submit error:', error);
       toast({
         title: "Error sending message",
         description: "Please try again or contact us directly via email.",
