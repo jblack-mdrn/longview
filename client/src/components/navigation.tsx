@@ -11,7 +11,6 @@ export default function Navigation() {
   const navLinks = [
     { href: "#why-longview", label: "Why Longview Street Partners" },
     { href: "#about", label: "Who we are" },
-    { href: "#process", label: "Our Process" },
     { href: "#contact", label: "Contact" },
   ];
 
