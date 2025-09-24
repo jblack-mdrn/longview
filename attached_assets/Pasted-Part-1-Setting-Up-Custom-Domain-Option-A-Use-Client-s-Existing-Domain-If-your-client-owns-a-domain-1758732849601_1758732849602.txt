@@ -1,0 +1,98 @@
+Part 1: Setting Up Custom Domain
+Option A: Use Client's Existing Domain
+If your client owns a domain (e.g., longviewstreetpartners.com):
+
+In Replit Dashboard:
+
+Go to your published static deployment
+Navigate to "Domains" or "Custom Domain" section
+Click "Add Custom Domain"
+Enter the client's domain name
+DNS Records Setup (Client's Domain Registrar):
+
+Replit will provide specific A and TXT records
+Client must add these records to their domain's DNS settings
+A Record: Points domain to Replit's IP address
+TXT Record: Verifies domain ownership
+Important: Only use A records (no AAAA records)
+Avoid: Cloudflare proxied records (causes SSL certificate issues)
+DNS Propagation:
+
+Wait up to 48 hours for DNS changes to take effect
+Verify domain connection in Replit dashboard
+Replit automatically provides SSL/TLS certificates
+Option B: Purchase Domain Through Replit
+Easiest option - Replit handles everything automatically:
+
+Purchase domain directly in Replit
+Automatic DNS configuration
+Includes WHOIS privacy protection
+Automatic renewals
+No manual DNS setup required
+Part 2: Transferring Ownership to Client
+Method 1: Organization Transfer (Recommended)
+Client Creates Replit Account:
+
+Client signs up for Replit account
+Client creates an Organization or Team Workspace
+Add Client as Collaborator:
+
+In your Replit project, go to "Share"
+Add client's email as collaborator
+Give them admin/owner permissions
+Transfer Project:
+
+Use the "Transfer to Organization" feature
+Transfer project to client's organization
+Benefits: Maintains deployment URLs, immediate transfer
+Note: Transfer is irreversible
+Method 2: Direct Collaboration
+Share Project Access:
+Click "Share" button in your Replit project
+Add client's email address
+Grant "Edit" permissions
+Client gets full access to code and deployment settings
+Part 3: Client Management Instructions
+What Your Client Will Be Able To Do:
+Content Updates:
+
+Edit text, images, and content directly in the code
+Use the built-in editor to make changes
+Changes auto-deploy after editing
+Domain Management:
+
+Configure custom domain settings
+Monitor SSL certificate status
+Manage DNS configurations
+Deployment Control:
+
+Republish site with updates
+Monitor deployment status
+Access deployment logs
+Code Access:
+
+Full access to all website files
+Ability to make design changes
+Download/backup code if needed
+Simple Update Process for Client:
+Open Replit project
+Edit files (content in React components)
+Run ./build-static.sh command
+Click "Publish" to deploy changes
+Changes go live immediately
+Part 4: Handoff Checklist
+Provide Client With:
+
+ Replit project access/ownership
+ Custom domain setup instructions
+ Login credentials for Replit account
+ Documentation of site structure
+ Contact information for technical support
+ Backup of all files
+Client Should Have:
+
+ Replit account with project access
+ Domain pointed to their site
+ SSL certificate active
+ Understanding of update process
+ Access to all deployment settings
