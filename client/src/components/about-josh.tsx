@@ -27,10 +27,16 @@ export default function AboutJosh() {
               <User className="w-6 h-6 text-white" />
             </div>
             <h3 className="text-xl font-bold text-navy-blue mb-4">Personal Foundation</h3>
-            <p className="text-gray-600 leading-relaxed">
-              Raised in Miami, FL and North Carolina<br/>
-              Received a BSBA from UNC Chapel Hill and an MBA from Wharton at UPenn
-            </p>
+            <ul className="text-gray-600 leading-relaxed space-y-2">
+              <li className="flex items-start">
+                <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                Raised in Miami, FL and North Carolina
+              </li>
+              <li className="flex items-start">
+                <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                Received a BSBA from UNC Chapel Hill and an MBA from Wharton at UPenn
+              </li>
+            </ul>
           </div>
 
           <div className="bg-gray-50 rounded-xl p-8 hover:shadow-lg transition-shadow duration-300">
@@ -64,7 +70,7 @@ export default function AboutJosh() {
 
 
         <div className="mt-16">
-          <h3 className="text-3xl font-bold text-navy-blue mb-8 text-center">More on Joshua:</h3>
+          <h3 className="text-3xl font-bold text-navy-blue mb-8 text-center">More on Joshua</h3>
           <div className="bg-white rounded-2xl p-8 lg:p-12 shadow-lg">
             <p className="text-gray-700 mb-6 leading-relaxed">
               Joshua Carmenate is the Managing Partner, and dedicated entrepreneur behind Longview Street Partners. Born and raised in Miami, FL to Cuban-American parents who immigrated in the 1960s with few belongings or financial resources. Joshua thus learned the value of hard-work and perseverance from a young age, as his parents worked tirelessly to provide a life of opportunity for Joshua and his two sisters, despite lacking advanced education. A "third culture kid", Joshua possesses a deep appreciation for diverse perspectives and the value of hard work.
