@@ -1,9 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
-import logoPath from "@assets/LSP Logo 1 (Aug-25)_1755621254564.png";
-
-import ChatGPT_Image_Sep_11__2025__11_07_47_AM from "@assets/ChatGPT Image Sep 11, 2025, 11_07_47 AM.png";
+import LSPLogo from "@assets/LSP Logo 1 (Aug-25)_1755621254564.png";
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -29,9 +27,9 @@ export default function Navigation() {
           <div className="flex justify-between items-center h-20">
             <div className="flex items-center">
               <img 
-                src={ChatGPT_Image_Sep_11__2025__11_07_47_AM} 
+                src={LSPLogo} 
                 alt="Longview Street Partners Logo" 
-                className="h-16 w-auto" 
+                className="h-24 w-auto bg-transparent" 
               />
             </div>
             <div className="hidden md:block">

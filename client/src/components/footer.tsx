@@ -1,6 +1,4 @@
-import logoPath from "@assets/LSP Logo 1 (Aug-25)_1755621254564.png";
-
-import ChatGPT_Image_Sep_11__2025__11_07_47_AM from "@assets/ChatGPT Image Sep 11, 2025, 11_07_47 AM.png";
+import LSPLogo from "@assets/LSP Logo 1 (Aug-25)_1755621254564.png";
 
 export default function Footer() {
   return (
@@ -8,9 +6,9 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center text-center">
           <img 
-            src={ChatGPT_Image_Sep_11__2025__11_07_47_AM} 
+            src={LSPLogo} 
             alt="Longview Street Partners Logo" 
-            className="h-12 w-auto mb-6 opacity-80" 
+            className="h-12 w-auto mb-6 opacity-80 bg-transparent" 
           />
           <p className="text-sm mb-2">
             © 2025 Longview Street Partners. All rights reserved.
