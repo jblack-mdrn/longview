@@ -10,62 +10,62 @@ export default function ComparisonTable() {
         <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-0">
             {/* Header Row */}
-            <div className="bg-gray-100 p-6 font-bold text-navy-blue text-lg border-b border-gray-200">
+            <div className="bg-gray-100 p-6 font-bold text-navy-blue text-xl border-b border-gray-200 flex items-center justify-center text-center">
               
             </div>
-            <div className="bg-gradient-to-br from-carolina-blue to-navy-blue p-6 font-bold text-white text-lg border-b border-gray-200 border-4 border-carolina-blue rounded-tl-lg md:rounded-none">
+            <div className="bg-gradient-to-br from-carolina-blue to-navy-blue p-6 font-bold text-white text-xl border-b border-gray-200 border-4 border-carolina-blue rounded-tl-lg md:rounded-none flex items-center justify-center text-center">
               Longview Street Partners
             </div>
-            <div className="bg-gray-100 p-6 font-bold text-navy-blue text-lg border-b border-gray-200">
+            <div className="bg-gray-100 p-6 font-bold text-navy-blue text-xl border-b border-gray-200 flex items-center justify-center text-center">
               Private Equity
             </div>
-            <div className="bg-gray-100 p-6 font-bold text-navy-blue text-lg border-b border-gray-200">
+            <div className="bg-gray-100 p-6 font-bold text-navy-blue text-xl border-b border-gray-200 flex items-center justify-center text-center">
               Venture Capital / Growth Equity
             </div>
 
             {/* Goal Row */}
-            <div className="bg-gray-50 p-6 font-semibold text-navy-blue border-b border-gray-200 text-center text-[26px]">
+            <div className="bg-gray-50 p-6 font-semibold text-navy-blue border-b border-gray-200 text-center text-2xl flex items-center justify-center">
               Goal
             </div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 border-l-4 border-r-4 border-carolina-blue">
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 border-l-4 border-r-4 border-carolina-blue text-lg flex items-center justify-center text-center">
               Operate your company for the long-term
             </div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200">Focused on financial return</div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200">Focused on financial return</div>
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 text-lg flex items-center justify-center text-center">Focused on financial return</div>
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 text-lg flex items-center justify-center text-center">Focused on financial return</div>
 
             {/* Post-Acquisition Operating Structure Row */}
-            <div className="bg-gray-50 p-6 font-semibold text-navy-blue border-b border-gray-200">Post-Acquisition</div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 border-l-4 border-r-4 border-carolina-blue">
+            <div className="bg-gray-50 p-6 font-semibold text-navy-blue border-b border-gray-200 text-xl flex items-center justify-center text-center">Post-Acquisition</div>
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 border-l-4 border-r-4 border-carolina-blue text-lg flex items-center justify-center text-center">
               Flexible, needs of the business are priority
             </div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200">
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 text-lg flex items-center justify-center text-center">
               You are required to remain post-acquisition
             </div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200">
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 text-lg flex items-center justify-center text-center">
               You are required to continue as CEO post-acquisition
             </div>
 
             {/* Time Horizon for Sale Row */}
-            <div className="bg-gray-50 p-6 font-semibold text-navy-blue border-b border-gray-200">Time Horizon</div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 border-l-4 border-r-4 border-carolina-blue">Flexible; we aim to operate your business for the long-term</div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200">
+            <div className="bg-gray-50 p-6 font-semibold text-navy-blue border-b border-gray-200 text-xl flex items-center justify-center text-center">Time Horizon</div>
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 border-l-4 border-r-4 border-carolina-blue text-lg flex items-center justify-center text-center">Flexible; we aim to operate your business for the long-term</div>
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 text-lg flex items-center justify-center text-center">
               Goal to sell in 3-5 years
             </div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200">
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 text-lg flex items-center justify-center text-center">
               Focus only until next round (1-3 years)
             </div>
 
             {/* Value Creation Row */}
-            <div className="bg-gray-50 p-6 font-semibold text-navy-blue">
+            <div className="bg-gray-50 p-6 font-semibold text-navy-blue text-xl flex items-center justify-center text-center">
               Value Creation
             </div>
-            <div className="bg-white p-6 text-gray-800 border-l-4 border-r-4 border-b-4 border-carolina-blue rounded-bl-lg md:rounded-none">
+            <div className="bg-white p-6 text-gray-800 border-l-4 border-r-4 border-b-4 border-carolina-blue rounded-bl-lg md:rounded-none text-lg flex items-center justify-center text-center">
               Long-term sustainable growth through driving better outcomes for customers, employees, vendors, investors
             </div>
-            <div className="bg-white p-6 text-gray-800">
+            <div className="bg-white p-6 text-gray-800 text-lg flex items-center justify-center text-center">
               Focus on short-term value creation: debt + cost-cutting
             </div>
-            <div className="bg-white p-6 text-gray-800">
+            <div className="bg-white p-6 text-gray-800 text-lg flex items-center justify-center text-center">
               Growth targets (50-100%+) push good companies into an unsustainable cash burn path
             </div>
           </div>
