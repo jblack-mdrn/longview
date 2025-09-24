@@ -53,35 +53,8 @@ export default function Contact() {
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">If you know a wonderful software company that we should meet, we'd be thrilled to speak.</p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-start">
-          <div>
-            <h3 className="text-2xl font-bold mb-8">Get In Touch</h3>
-            <div className="space-y-6">
-              <div className="flex items-center">
-                <Mail className="w-6 h-6 text-carolina-blue mr-4" />
-                <div>
-                  <div className="font-semibold">Email</div>
-                  <a href="mailto:joshua@longviewstreet.co" className="text-carolina-blue hover:text-blue-300 transition-colors">joshua@longviewstreet.co</a>
-                </div>
-              </div>
-              
-              <div className="flex items-center">
-                <MapPin className="w-6 h-6 text-carolina-blue mr-4" />
-                <div>
-                  <div className="font-semibold">Location</div>
-                  <div className="text-gray-300">Miami, FL</div>
-                </div>
-              </div>
-
-              
-            </div>
-
-            
-
-            
-          </div>
-
-          <div className="bg-white/10 rounded-xl p-8">
+        <div className="flex justify-center">
+          <div className="bg-white/10 rounded-xl p-8 w-full max-w-2xl">
             <h3 className="text-2xl font-bold mb-6">Send a Message</h3>
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
@@ -146,6 +119,27 @@ export default function Contact() {
                 {isSubmitting ? "Sending..." : "Send Message"}
               </Button>
             </form>
+          </div>
+        </div>
+        
+        <div className="mt-16 text-center">
+          <h3 className="text-2xl font-bold mb-8">Get In Touch</h3>
+          <div className="flex justify-center space-x-12">
+            <div className="flex items-center">
+              <Mail className="w-6 h-6 text-carolina-blue mr-4" />
+              <div>
+                <div className="font-semibold">Email</div>
+                <a href="mailto:joshua@longviewstreet.co" className="text-carolina-blue hover:text-blue-300 transition-colors">joshua@longviewstreet.co</a>
+              </div>
+            </div>
+            
+            <div className="flex items-center">
+              <MapPin className="w-6 h-6 text-carolina-blue mr-4" />
+              <div>
+                <div className="font-semibold">Location</div>
+                <div className="text-gray-300">Miami, FL</div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
