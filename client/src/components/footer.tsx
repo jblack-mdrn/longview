@@ -1,4 +1,4 @@
-import LSPLogo from "@assets/LSP Logo 1 (Aug-25)_1755621254564.png";
+import LSPLogo from "@assets/LongviewStreetLogo_1758730800740.png";
 
 export default function Footer() {
   return (
