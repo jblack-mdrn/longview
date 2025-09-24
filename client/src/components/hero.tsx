@@ -35,9 +35,7 @@ export default function Hero() {
             <Button
               onClick={() => handleNavClick("#about")}
               className="bg-carolina-blue hover:bg-blue-600 text-white px-10 py-4 text-lg font-medium"
-            >
-              Learn About Josh
-            </Button>
+            >Learn About Joshua</Button>
             <Button
               variant="outline"
               onClick={() => handleNavClick("#contact")}
