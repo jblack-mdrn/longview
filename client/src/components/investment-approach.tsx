@@ -76,7 +76,7 @@ export default function InvestmentApproach() {
               </div>
               <div className="flex justify-between items-center py-2">
                 <span className="text-gray-600">Profitability</span>
-                <span className="font-semibold text-navy-blue">Profitable, or clear path to profitability</span>
+                <span className="font-semibold text-navy-blue">Profitable, or immediate path to profitability</span>
               </div>
             </div>
           </div>
