@@ -7,7 +7,7 @@ import familyImage from "@assets/family pic_1758547997936.jpg";
 export default function AboutJosh() {
 
   return (
-    <section id="about" className="py-20 bg-white">
+    <section id="about" className="py-20 bg-white scroll-mt-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <div className="flex flex-col items-center mb-8">
