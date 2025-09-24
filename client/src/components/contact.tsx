@@ -78,14 +78,7 @@ export default function Contact() {
 
             
 
-            <div className="mt-6 p-6 bg-white/10 rounded-lg">
-              <h4 className="font-bold text-lg mb-4">For Business Owners</h4>
-              <p className="text-gray-300 text-sm leading-relaxed">
-                Considering a transition for your B2B SaaS business? We offer a unique alternative 
-                to traditional buyers, with a commitment to preserving your company's culture 
-                and values while driving sustainable growth.
-              </p>
-            </div>
+            
           </div>
 
           <div className="bg-white/10 rounded-xl p-8">
