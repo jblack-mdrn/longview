@@ -7,9 +7,12 @@ export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navLinks = [
-    { href: "#why-longview", label: "Why Longview Street Partners" },
-    { href: "#about", label: "Who we are" },
-    { href: "#contact", label: "Contact" },
+    { href: "#hero", label: "Home" },
+    { href: "#why-longview", label: "Why LSP" },
+    { href: "#approach", label: "Criteria" },
+    { href: "#about", label: "Meet the Entrepreneur" },
+    { href: "#process", label: "Our Process" },
+    { href: "#contact", label: "Contact", isButton: true },
   ];
 
   const handleNavClick = (href: string) => {
@@ -38,7 +41,10 @@ export default function Navigation() {
                   <button
                     key={link.href}
                     onClick={() => handleNavClick(link.href)}
-                    className="text-navy-blue hover:text-carolina-blue transition-colors duration-200 font-medium text-lg"
+                    className={link.isButton 
+                      ? "bg-carolina-blue hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-medium text-lg transition-colors duration-200"
+                      : "text-navy-blue hover:text-carolina-blue transition-colors duration-200 font-medium text-lg"
+                    }
                   >
                     {link.label}
                   </button>
@@ -66,7 +72,10 @@ export default function Navigation() {
                 <button
                   key={link.href}
                   onClick={() => handleNavClick(link.href)}
-                  className="block w-full text-left px-3 py-2 text-navy-blue hover:text-carolina-blue font-medium"
+                  className={link.isButton
+                    ? "block w-full text-center bg-carolina-blue hover:bg-blue-600 text-white px-4 py-3 rounded-lg font-medium mx-3 mb-2"
+                    : "block w-full text-left px-3 py-2 text-navy-blue hover:text-carolina-blue font-medium"
+                  }
                 >
                   {link.label}
                 </button>
