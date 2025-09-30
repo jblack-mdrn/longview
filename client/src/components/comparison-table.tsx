@@ -46,7 +46,8 @@ export default function ComparisonTable() {
 
             {/* Time Horizon for Sale Row */}
             <div className="bg-gray-50 p-6 font-semibold text-navy-blue border-b border-gray-200 flex items-center justify-center text-center text-[24px]">Time Horizon</div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 border-l-4 border-r-4 border-carolina-blue text-lg flex items-center justify-center text-center">Flexible; we aim to operate your business for the long-term</div>
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 border-l-4 border-r-4 border-carolina-blue text-lg flex items-center justify-center text-center">Flexible; 
+            we aim to operate your business for the long-term</div>
             <div className="bg-white p-6 text-gray-800 border-b border-gray-200 text-lg flex items-center justify-center text-center">
               Goal to sell in 3-5 years
             </div>
