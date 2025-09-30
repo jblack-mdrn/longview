@@ -53,8 +53,10 @@ export default function ComparisonTable() {
             <div className="bg-white p-6 text-gray-800 border-b border-gray-200 text-lg flex items-center justify-center text-center">
               Goal to sell in 3-5 years
             </div>
-            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 text-lg flex items-center justify-center text-center">Focus only until next round 
-            (1-3 years)</div>
+            <div className="bg-white p-6 text-gray-800 border-b border-gray-200 text-lg flex items-center justify-center text-center">
+              Focus only until next round<br />
+              (1-3 years)
+            </div>
 
             {/* Value Creation Row */}
             <div className="bg-gray-50 p-6 font-semibold text-navy-blue flex items-center justify-center text-center text-[24px]">
