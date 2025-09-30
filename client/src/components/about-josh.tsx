@@ -68,7 +68,7 @@ export default function AboutJosh() {
               </li>
               <li className="flex items-start">
                 <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                Head of Finance & Ops at an early stage vertical SaaS co, helped grow the business grow 160%+
+                Head of Finance & Ops at an early stage vertical SaaS co, helped the business grow 160%+
               </li>
             </ul>
           </div>
@@ -79,7 +79,7 @@ export default function AboutJosh() {
           <h3 className="text-3xl font-bold text-navy-blue mb-8 text-center">More on Joshua</h3>
           <div className="bg-white rounded-2xl p-8 lg:p-12 shadow-lg">
             <p className="text-gray-700 mb-6 leading-relaxed">
-              Joshua Carmenate is the Managing Partner, and dedicated entrepreneur behind Longview Street Partners. Born and raised in Miami, FL to Cuban-American parents who immigrated in the 1960s with few belongings or financial resources. Joshua thus learned the value of  perseverance from a young age. A "third culture kid", Joshua possesses a deep appreciation for diverse perspectives and the value of hard work.
+              Joshua Carmenate is the Managing Partner and the dedicated entrepreneur behind Longview Street Partners. Born and raised in Miami, FL to Cuban-American parents who immigrated in the 1960s with few belongings or financial resources, Joshua learned the value of perseverance from a young age. A "third culture kid", Joshua possesses a deep appreciation for diverse perspectives and the value of hard work.
             </p>
             <p className="text-gray-700 mb-6 leading-relaxed">
               First in his family to attend university, Joshua graduated from UNC Chapel Hill with a BS in Business Administration and completed his MBA at Wharton at UPenn.

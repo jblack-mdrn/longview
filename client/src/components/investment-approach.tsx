@@ -18,7 +18,7 @@ export default function InvestmentApproach() {
                 <div>
                   <h4 className="font-bold text-lg text-navy-blue mb-2">B2B SaaS with Recurring Revenue Model</h4>
                   <p className="text-gray-600">
-                    Recurring revenue model (or immediate ability to transition to recurring revenue immediately). Focus on sticky, mission-critical software (ICP Gross Retention 90%+ / Net Retention 100%+)
+                    Recurring revenue model (or ability to transition to recurring revenue). Focus on sticky, mission-critical software (ICP Gross Retention 90%+ / Net Retention 100%+)
                   </p>
                 </div>
               </div>
@@ -45,7 +45,7 @@ export default function InvestmentApproach() {
                 <div>
                   <h4 className="font-bold text-lg text-navy-blue mb-2">Growth Potential</h4>
                   <p className="text-gray-600">
-                    A Strong brand within its industry, participating in a growing industry with clear tailwinds. ARR growth 10%+ at-acquisition with potential for substantial acceleration (30%+)
+                    A strong brand within its industry, participating in a growing industry with clear tailwinds. ARR growth 10%+ at-acquisition with potential for substantial acceleration (30%+)
                   </p>
                 </div>
               </div>
