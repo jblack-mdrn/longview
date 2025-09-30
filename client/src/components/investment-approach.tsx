@@ -44,9 +44,7 @@ export default function InvestmentApproach() {
                 <div className="w-2 h-2 bg-carolina-blue rounded-full mt-3 mr-4"></div>
                 <div>
                   <h4 className="font-bold text-lg text-navy-blue mb-2">Growth Potential</h4>
-                  <p className="text-gray-600">
-                    A strong brand within its industry, participating in a growing industry with clear tailwinds. ARR growth 10%+ at-acquisition with potential for substantial acceleration (30%+)
-                  </p>
+                  <p className="text-gray-600">A strong brand within its industry, participating in a growing industry with clear tailwinds. ARR growth 10%+ at-acquisition</p>
                 </div>
               </div>
               <div className="flex items-start">
