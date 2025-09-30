@@ -69,7 +69,7 @@ export default function InvestmentApproach() {
               </div>
               <div className="flex justify-between items-center py-2 border-b border-gray-100">
                 <span className="text-gray-600">ARR growth</span>
-                <span className="font-semibold text-navy-blue">10%+ at-acquisition, path to 30%+</span>
+                <span className="font-semibold text-navy-blue">10%+ at-acquisition</span>
               </div>
               <div className="flex justify-between items-center py-2 border-b border-gray-100">
                 <span className="text-gray-600">ICP Gross Retention / Net Retention</span>
