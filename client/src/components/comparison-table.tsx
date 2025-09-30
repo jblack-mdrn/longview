@@ -19,9 +19,8 @@ export default function ComparisonTable() {
             <div className="bg-gray-100 p-6 font-bold text-navy-blue text-xl border-b border-gray-200 flex items-center justify-center text-center">
               Private Equity
             </div>
-            <div className="bg-gray-100 p-6 font-bold text-navy-blue text-xl border-b border-gray-200 flex items-center justify-center text-center">
-              Venture Capital / Growth Equity
-            </div>
+            <div className="bg-gray-100 p-6 font-bold text-navy-blue text-xl border-b border-gray-200 flex items-center justify-center text-center">Venture Capital / 
+            Growth Equity</div>
 
             {/* Goal Row */}
             <div className="bg-gray-50 p-6 font-semibold text-navy-blue border-b border-gray-200 text-center text-2xl flex items-center justify-center">
