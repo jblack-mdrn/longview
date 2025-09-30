@@ -64,11 +64,15 @@ export default function AboutJosh() {
             <ul className="text-gray-600 leading-relaxed space-y-2">
               <li className="flex items-start">
                 <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                Head of FP&A / Strategic Finance at horizontal SaaS co, helped scale from $45MM to $70MM ARR
+                4 years as a SaaS operating executive
               </li>
               <li className="flex items-start">
                 <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                Head of Finance & Ops at an early stage vertical SaaS co, helped the business grow 160%+
+                Head of Finance & Ops at an early stage vertical SaaS co, helped grow the business 160%+
+              </li>
+              <li className="flex items-start">
+                <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                Head of FP&A / Strategic Finance at horizontal SaaS co, helped scale to $70MM+ ARR
               </li>
             </ul>
           </div>
