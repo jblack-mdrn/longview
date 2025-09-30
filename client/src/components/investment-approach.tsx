@@ -51,9 +51,7 @@ export default function InvestmentApproach() {
                 <div className="w-2 h-2 bg-carolina-blue rounded-full mt-3 mr-4"></div>
                 <div>
                   <h4 className="font-bold text-lg text-navy-blue mb-2">Strong Unit Economics</h4>
-                  <p className="text-gray-600">
-                    Companies with sustainable unit economics (60%+ gross margin at-acquisition, path to 80%+). Profitable, or an immediate path to profitability
-                  </p>
+                  <p className="text-gray-600">Companies with sustainable unit economics (60%+ gross margin at-acquisition). Profitable, or an immediate path to profitability</p>
                 </div>
               </div>
             </div>
