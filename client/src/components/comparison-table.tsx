@@ -8,7 +8,8 @@ export default function ComparisonTable() {
         </div>
 
         <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-0">
+          <div className="overflow-x-auto">
+            <div className="min-w-[800px] grid grid-cols-4 gap-0">
             {/* Header Row */}
             <div className="bg-gray-100 p-6 font-bold text-navy-blue text-xl border-b border-gray-200 flex items-center justify-center text-center">
               
@@ -70,6 +71,7 @@ export default function ComparisonTable() {
             </div>
             <div className="bg-white p-6 text-gray-800 text-lg flex items-center justify-center text-center">
               Growth targets (50-100%+) push good companies into an unsustainable cash burn path
+            </div>
             </div>
           </div>
         </div>
