@@ -27,9 +27,7 @@ export default function Hero() {
               <p className="text-xl text-gray-700 mb-6 leading-relaxed">
                 Longview Street Partners is led by Managing Partner, Joshua Carmenate, an entrepreneur with more than a decade of investing and operating experience (most recently as Head of Finance and Operations of a high growth SaaS co). Partnered with seasoned entrepreneurs who have successfully led and scaled software companies, Joshua Carmenate formed Longview Street Partners to find and enhance the operational excellence of one small to medium-sized software business.
               </p>
-              <p className="text-xl text-gray-700 mb-6 leading-relaxed">
-                As Managing Partner, my role is to be a long-term steward of the unique business you created, preserving what makes your business special while driving sustainable growth for customers, employees, vendors, and shareholders.
-              </p>
+              <p className="text-xl text-gray-700 mb-6 leading-relaxed">Longview Street Partners is committed to being a long-term steward of the unique business you created, preserving what makes your business special while driving sustainable growth for customers, employees, vendors, and shareholders.</p>
               <p className="text-2xl font-bold text-carolina-blue text-center">Your legacy is our mission</p>
             </div>
           </div>
