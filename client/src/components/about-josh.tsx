@@ -64,7 +64,7 @@ export default function AboutJosh() {
             <ul className="text-gray-600 leading-relaxed space-y-2">
               <li className="flex items-start">
                 <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                4 years as a SaaS operating executive
+                4+ years as a SaaS operating executive
               </li>
               <li className="flex items-start">
                 <span className="w-2 h-2 bg-carolina-blue rounded-full mt-2 mr-3 flex-shrink-0"></span>
