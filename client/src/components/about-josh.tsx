@@ -86,7 +86,6 @@ export default function AboutJosh() {
               Joshua Carmenate is the Managing Partner and the dedicated entrepreneur behind Longview Street Partners. Born and raised in Miami, FL to Cuban-American parents who immigrated in the 1960s with few belongings or financial resources, Joshua learned the value of perseverance from a young age. A "third culture kid", Joshua possesses a deep appreciation for diverse perspectives and the value of hard work.
             </p>
             
-            <p className="text-gray-700 mb-6 leading-relaxed">After investing in software for several years, Joshua decided he wanted to build businesses as an operator (and has done so for the past 4+ years). His first operating role was as Head of FP&A / Strategic Finance for a horizontal software company, which he helped scale to $70MM+ ARR. In that role, he led the company's budgeting, go-to-market finance, and strategic financial planning. He then undertook the challenge of leading all finance and operations for an early-stage, high growth vertical SaaS company, which he helped grow 160%+.</p>
             <p className="text-gray-700 mb-8 leading-relaxed">Nowadays, outside the office you can find Joshua scuba diving, trekking, wine tasting, playing basketball, or planning his next international trip with friends (still ~150 countries and cultures left to explore!).</p>
             
             {/* Personal Photos Section */}
