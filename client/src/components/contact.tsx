@@ -94,7 +94,7 @@ export default function Contact() {
                   value={formData.email}
                   onChange={(e) => handleInputChange("email", e.target.value)}
                   className="bg-white/20 border-white/30 text-white placeholder:text-gray-300 focus:ring-carolina-blue focus:border-carolina-blue"
-                  placeholder="your.email@example.com"
+                  placeholder="joshua@longviewstreet.co"
                   required
                 />
               </div>
