@@ -43,6 +43,33 @@ An informational website for Longview Street Partners search fund showcasing Jos
 - Production build: `npm run build` 
 - Static deployment build: `./build-static.sh` (reorganizes files for Replit static deployment)
 
+## Contact Form Setup (Formspree)
+The contact form uses Formspree for email delivery to joshua@longviewstreet.co.
+
+### Current Status
+- Form implementation: Complete (native HTML form submission)
+- Form ID: **NEEDS SETUP** - Current ID `xjkvlobw` is invalid
+
+### Setup Instructions
+To activate the contact form:
+1. Go to https://formspree.io and create a free account
+2. Click the + button to create a new form
+3. Name it "Longview Street Contact Form" (or similar)
+4. After creation, go to the Integration tab
+5. Copy your form ID from the endpoint URL: `https://formspree.io/f/{YOUR_FORM_ID}`
+6. Update `client/src/components/contact.tsx` line 19:
+   - Change: `action="https://formspree.io/f/xjkvlobw"`
+   - To: `action="https://formspree.io/f/{YOUR_FORM_ID}"`
+7. Rebuild the site with `./build-static.sh`
+8. Republish the deployment
+
+### Form Configuration
+- Free plan: 50 submissions/month
+- Email delivery to: joshua@longviewstreet.co
+- Fields: Name, Email, Subject (dropdown), Message
+- Spam protection: Built-in with Formspree
+
 ## Recent Changes
 - Initial project setup - Aug 19, 2025
 - Fixed deployment configuration for static hosting - Aug 19, 2025
+- Converted contact form to Formspree native HTML format - Nov 11, 2025
