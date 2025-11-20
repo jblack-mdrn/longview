@@ -15,7 +15,7 @@ export default function Contact() {
         <div className="flex justify-center">
           <div className="bg-white/10 rounded-xl p-8 w-full max-w-2xl">
             <h3 className="text-2xl font-bold mb-6">Send a Message</h3>
-            <form action="https://formspree.io/f/xjkvlobw" method="POST" className="space-y-6">
+            <form action="https://formspree.io/f/xzzynlrg" method="POST" className="space-y-6">
               <div>
                 <label htmlFor="name" className="block text-sm font-medium mb-2">Name</label>
                 <Input
