@@ -8,7 +8,7 @@ export default function Footer() {
           <img 
             src={LSPLogo} 
             alt="Longview Street Partners Logo" 
-            className="h-12 w-auto mb-6 opacity-80 bg-transparent" 
+            className="h-16 w-auto mb-6 opacity-80 bg-transparent" 
           />
           <p className="text-sm mb-2">
             © 2025 Longview Street Partners. All rights reserved.
