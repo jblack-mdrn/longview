@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
-import LSPLogo from "@assets/LongviewStreetLogo_1758730800740.png";
+import LSPLogo from "@assets/LSP_BlueGray_1764718551571.png";
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
