@@ -1,9 +1,19 @@
+import { useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Mail, MapPin } from "lucide-react";
+import { trackEvent } from "@/lib/analytics";
 
 export default function Contact() {
+  const formStarted = useRef(false);
+
+  const handleFormStart = () => {
+    if (formStarted.current) return;
+    formStarted.current = true;
+    trackEvent("contact_form_started", { location: "contact" });
+  };
+
   return (
     <section id="contact" className="py-20 bg-navy-blue text-white scroll-mt-32">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -15,7 +25,17 @@ export default function Contact() {
         <div className="flex justify-center">
           <div className="bg-white/10 rounded-xl p-8 w-full max-w-2xl">
             <h3 className="text-2xl font-bold mb-6">Send a Message</h3>
-            <form action="https://formspree.io/f/xzzynlrg" method="POST" className="space-y-6">
+            <form
+              action="https://formspree.io/f/xzzynlrg"
+              method="POST"
+              className="space-y-6"
+              onChange={handleFormStart}
+              onSubmit={() => {
+                // Native validation runs first. This is an attempt, not delivery confirmation.
+                handleFormStart();
+                trackEvent("contact_form_submitted", { location: "contact" });
+              }}
+            >
               <div>
                 <label htmlFor="name" className="block text-sm font-medium mb-2">Name</label>
                 <Input
@@ -91,7 +111,7 @@ export default function Contact() {
               <Mail className="w-6 h-6 text-carolina-blue mr-4" />
               <div>
                 <div className="font-semibold">Email</div>
-                <a href="mailto:joshua@longviewstreet.co" className="text-carolina-blue hover:text-blue-300 transition-colors">joshua@longviewstreet.co</a>
+                <a href="mailto:joshua@longviewstreet.co" onClick={() => trackEvent("email_clicked", { location: "contact" })} className="text-carolina-blue hover:text-blue-300 transition-colors">joshua@longviewstreet.co</a>
               </div>
             </div>
             

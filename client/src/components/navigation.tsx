@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import LSPLogo from "@assets/LSP_BlueGray_1764718551571.png";
+import { trackEvent } from "@/lib/analytics";
 
 export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -15,7 +16,8 @@ export default function Navigation() {
     { href: "#contact", label: "Contact", isButton: true },
   ];
 
-  const handleNavClick = (href: string) => {
+  const handleNavClick = (href: string, location: "desktop" | "mobile") => {
+    trackEvent("navigation_clicked", { section: href.slice(1), location });
     const target = document.querySelector(href);
     if (target) {
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -40,7 +42,7 @@ export default function Navigation() {
                 {navLinks.map((link) => (
                   <button
                     key={link.href}
-                    onClick={() => handleNavClick(link.href)}
+                    onClick={() => handleNavClick(link.href, "desktop")}
                     className={link.isButton 
                       ? "bg-carolina-blue hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-medium text-lg transition-colors duration-200"
                       : "text-navy-blue hover:text-carolina-blue transition-colors duration-200 font-medium text-lg"
@@ -71,7 +73,7 @@ export default function Navigation() {
               {navLinks.map((link) => (
                 <button
                   key={link.href}
-                  onClick={() => handleNavClick(link.href)}
+                  onClick={() => handleNavClick(link.href, "mobile")}
                   className={link.isButton
                     ? "block w-full text-center bg-carolina-blue hover:bg-blue-600 text-white px-4 py-3 rounded-lg font-medium mx-3 mb-2"
                     : "block w-full text-left px-3 py-2 text-navy-blue hover:text-carolina-blue font-medium"

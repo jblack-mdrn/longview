@@ -1,7 +1,9 @@
 import { Button } from "@/components/ui/button";
+import { trackEvent } from "@/lib/analytics";
 
 export default function Hero() {
   const handleNavClick = (href: string) => {
+    trackEvent("cta_clicked", { section: href.slice(1), location: "hero" });
     const target = document.querySelector(href);
     if (target) {
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });

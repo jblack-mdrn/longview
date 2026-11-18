@@ -1,3 +1,5 @@
+import { trackEvent } from "@/lib/analytics";
+
 export default function MeetPartners() {
   const partners = [
     {
@@ -78,6 +80,7 @@ export default function MeetPartners() {
                       href={partner.website} 
                       target="_blank" 
                       rel="noopener noreferrer"
+                      onClick={() => trackEvent("partner_website_clicked", { partner: index + 1, location: "partners" })}
                       className="text-carolina-blue hover:text-navy-blue font-semibold underline decoration-2 underline-offset-2 transition-colors duration-200"
                     >
                       {partner.name}
